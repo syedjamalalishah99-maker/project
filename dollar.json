@@ -1,0 +1,55 @@
+[
+    {
+        "B_image" :"assests/dollar barnds1.jpeg",
+        "title" : "NOTEBOOOK",
+        "price" : "200"
+         
+    },
+    
+    {
+        "B_image" :"assests/DOLLAR.6.jfif",
+        "title" : "DOLLAR MARKERS",
+        "price" : "100"
+         
+    },
+
+
+
+
+    {
+        "B_image" :"assests/dollar.3.jfif",
+        "title" : "DOLLAR INK",
+        "price" : "70"
+         
+    },
+
+
+
+    {
+        "B_image" :"assests/dollar.2.jfif",
+        "title" : "DOLLAR  PENS",
+        "price" : ""
+         
+    },
+
+
+
+
+    {
+        "B_image" :"assests/DOLLAR.4",
+        "title" : "DOLLAR POINTERS",
+        "price" : ""
+         
+    },
+
+
+
+    {
+        "B_image" :"assests/download.jfif",
+        "title" : "DOLLAR  PENS",
+        "price" : ""
+         
+    }
+
+
+]

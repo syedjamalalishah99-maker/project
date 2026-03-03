@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dropdown Navbar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <script src="./jquery-4.0.0.min.js"></script>
+</head>
+<style>
+  .card-img-top{
+    height: 200px;
+    object-fit: cover;
+}
+
+body{
+  background-color: #000;
+}
+.card{
+  background-color: #000;
+   box-shadow: 0 0 20px #0ef;
+}
+.card-title{
+  color: white;
+}
+
+</style>
+
+<body>
+<!-- navbar start -->
+<nav class="navbar">
+    <div class="logo"><img src="./Untitled.png" alt="" width=" 150px"></div>
+    
+    <ul class="nav-links">
+        <li><a href="./SALE.HTML">SALE</a></li>
+        
+        <li class="dropdown">
+            <a href="./STATIONARY.HTML" class="dropbtn">STATIONARY ▾</a>
+            <ul class="dropdown-content">
+                <li><a href="./PENS.HTML">PENS</a></li>
+                <li><a href="./MARKERS.HTML">MARKERS</a></li>
+                <li><a href="./COLOR.HTML">COLORS</a></li>
+                <li><a href="./ERASER.HTML">ERASERS</a></li>
+                <li><a href="./CHAT.HTML">CHAT PAPERS</a></li>
+                <li><a href="./SHEET.HTML">COMPUTER SHEETS</a></li>
+                <li><a href="./SHOPNER.HTML">SHOPNERS</a></li>
+            </ul>
+        </li>
+        <li class="dropdown">
+            <a href="./BRANDS.HTML" class="dropbtn">BRANDS ▾</a>
+            <ul class="dropdown-content">
+            <li><a href="./DOLLAR.HTML">DOLLAR $</a></li>
+            <li><a href="./PAINO.HTML">PIANO</a></li>
+            <li><a href="./DUX.HTML">DUX </a></li>
+            <li><a href="./dOM.HTML">DOM</a></li>
+            <li><a href="./NATRAJ.HTML">NATRAJ</a></li>
+            </ul>
+        </li>
+        <li><a href="./BAGS.HTML">ABOUT</a></li>
+        <li><a href="./ACCESSORIES.HTML">ACCCESSORIES</a></li>
+
+        <li class="dropdown">
+            <a href="./PRICES.HTML" class="drobtn">PRICES ▾</a>
+            <ul class="dropdown-content">
+                <li><a href="./HIGHPRICES.HTML">HIGH PRICES</a></li>
+                <li><a href="./LOWPRICE.HTML">LOW PRICES</a></li>
+            </ul>
+        </li>
+        <li><a href="./CONTACT.HTML">Contact</a></li>
+
+    </ul>
+</nav>
+
+<!-- navbar end -->
+ 
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-12">
+            <div id="carouselExampleDark" class="carousel carousel-dark slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="10000">
+      <img src="./assests/syed .jpeg" class="d-block w-100 img-fluid" alt="..." style="max-height: 500px;">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 style="color: #ecc7c7; font-size: 50px; font-style: oblique;">First slide label</h5>
+        <p style="font-size: 35px; color: white; font-style: italic;">Universal Stationary supports schools, offices, and businesses products.</p>
+      </div>
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="./assests/1.jfif.jpeg" class="d-block w-100 img-fluid" alt="..." style="max-height: 500px;">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 style=" color: #ecc7c7; font-style: oblique; font-size: 50px;">Second slide label</h5>
+        <p style="font-size: 35px; font-style: italic;">Universal Stationary supports schools, offices, and businesses products.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./assests/Мастер-класс ко Дню мамы.jpg.jpeg" class="d-block w-100 img-fluid" alt="..." style="max-height: 500px;">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 style="color: #ecc7c7; font-style: oblique; font-size: 50px; ">Third slide label</h5>
+        <p style="font-size: 35px; font-style: italic;">Universal Stationary supports schools, offices, and businesses products.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+        </div>
+    </div>
+</div>
+
+
+
+<h1 style="text-align: center; font-size: 90px; font-weight: 50px; font-style: initial; border-bottom: 1px solid; margin-left: 400px; margin-right: 400px; color: white;">PRODUCTS</h1>
+
+
+  <div class="container" id="card1">
+    <div class="row" id="myrow">
+       
+      
+        </div>
+    </div>
+ </div>
+ <script>
+    let html = "";
+
+    fetch('data.json')
+    .then(response => response.json())
+    .then(json =>{
+        for(let  value of json){
+            html +=  ` <div class="col-4  mb-3">
+        <div class="card" style="width: 18rem; ">
+  <img src="${value.p_image}" class="card-img-top" alt="..."heigth= "200">
+  <div class="card-body">
+    <h5 class="card-title">${value.title}</h5>
+    <p class="card-text">${value.price}</p>
+    <a href="somewhere.html" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+</div>`
+
+
+        }
+
+        document.getElementById('myrow').innerHTML= html;
+    })
+   
+</script>
+
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

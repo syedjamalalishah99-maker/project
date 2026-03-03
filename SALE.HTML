@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css"> -->
+    <script src="./jquery-4.0.0.min.js"></script>
+</head>
+<style>
+      body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #000;
+            color: white;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            background: black;
+        }
+
+        header h1 {
+            color: gold;
+            font-size: 40px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 40px;
+        }
+
+        .card {
+            background: #111;
+            width: 260px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 20px #0ef;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .sale {
+            position: absolute;
+            background: red;
+            color: white;
+            padding: 5px 10px;
+            font-weight: bold;
+            margin: 10px;
+            border-radius: 5px;
+        }
+
+        .content {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .content h3 {
+            margin: 10px 0;
+            color: gold;
+        }
+
+        .price {
+            font-size: 18px;
+        }
+
+        .old {
+            text-decoration: line-through;
+            color: gray;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px 20px;
+            background: gold;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: orange;
+        }
+</style>
+<body>
+    <header>
+
+    <h1>🔥 SALE 🔥</h1>
+    <p>Stationary Sale</p>
+    </header>
+
+    <div class="container">
+
+    <!-- card 1 -->
+    <div class="card">
+        <div class="sale">SALE</div>
+        <img src="./assests/sale 1.jfif" alt="">
+        <div class="content">
+            <h3></h3>
+            <p class="price"><span class="old">$150</span> $100</p>
+            <button><a href="./CONTACT.HTML">Buy Now</a></button>
+        </div>
+    </div>
+
+    <!-- card 2 -->
+    <div class="card">
+        <div class="sale">SALE</div>
+        <img src="./assests/sale 2.jfif" alt="">
+        <div class="content">
+            <h3></h3>
+            <p class="price"><span class="old">$200</span> $140</p>
+            <button><a href="./CONTACT.HTML">Buy Now</a></button>
+        </div>
+    </div>
+
+    <!-- card 3 -->
+    <div class="card">
+        <div class="sale">SALE</div>
+        <img src="./assests/sale 3.jfif" alt="">
+        <div class="content">
+            <h3></h3>
+            <p class="price"><span class="old">$300</span> $220</p>
+            <button><a href="./CONTACT.HTML">Buy Now</a></button>
+        </div>
+        </div>
+
+
+        <!-- card 4 -->
+        <div class="card">
+            <div class="sale">SALE</div>
+            <img src="./assests/sale 4.jfif" alt="">
+            <div class="content">
+                <h3></h3>
+                <p class="price"><span class="old">$300</span>$199</p>
+                <button><a href="./CONTACT.HTML">Buy Now</a></button>
+            </div>
+        </div>
+    </div>
+
+</div>
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+</body>
+</html>
