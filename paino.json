@@ -1,6 +1,6 @@
 [
     {
-        "c_image": "assests/paino.1.jpeg",
+        "c_image":"assests/newpaino.1.jpeg",
         "Title" : "",
         "Price" : "",
         "Discription" : ""
@@ -8,17 +8,7 @@
 
 
      {
-        "c_image": "assests/paino.2.jpeg",
-        "Title" : "",
-        "Price" : "",
-        "Discription" : ""
-    },
-
-
-
-
-     {
-        "c_image": "assests/paino.3.jfif",
+        "c_image": "assests/newpaino.2.jpeg",
         "Title" : "",
         "Price" : "",
         "Discription" : ""
@@ -28,7 +18,7 @@
 
 
      {
-        "c_image": "assests/paino.4.jpeg",
+        "c_image": "assests/newpaino.3.jpeg",
         "Title" : "",
         "Price" : "",
         "Discription" : ""
@@ -38,7 +28,17 @@
 
 
      {
-        "c_image": "assests/paino.5.jfif",
+        "c_image": "assests/newpaino.4.jpeg",
+        "Title" : "",
+        "Price" : "",
+        "Discription" : ""
+    },
+
+
+
+
+     {
+        "c_image": "assests/newpaino.5.jpeg",
         "Title" : "",
         "Price" : "",
         "Discription" : ""
@@ -47,7 +47,7 @@
 
 
      {
-        "c_image": "assests/paino.6.jfif",
+        "c_image": "assests/newpaino.6.jpeg",
         "Title" : "",
         "Price" : "",
         "Discription" : ""
