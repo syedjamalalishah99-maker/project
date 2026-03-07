@@ -1,159 +1,462 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Dropdown Navbar</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
-    <script src="./jquery-4.0.0.min.js"></script>
-</head>
-<style>
-  .card-img-top{
-    height: 200px;
-    object-fit: cover;
-}
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>universal stationary r</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive.css" />
 
-body{
-  background-color: #000;
-}
-.card{
-  background-color: #000;
-   box-shadow: 0 0 20px #0ef;
-  
-}
-.card-title{
-  color: white;
-}
-.logo{
-  padding-left: 50px;
-}
-footer {
-    text-align: center;
-    padding: 15px;
-    background: #0d47a1;
-    color: white;
-    margin-top: 40px;
-}
+    <link
+      rel="stylesheet"
+      href="./bootstrap-5.3.8-dist/css/bootstrap.min.css"
+    />
+  </head>
 
+  <body>
+    <div class="section-1">
+      <!-- navbar start -->
+      <nav class="navbar">
+        <div class="navbar-logo">
+          <img src="./assests/logo.png" alt="" width=" 260px" />
+        </div>
 
+        <ul class="nav-links">
+          <li><a href="./SALE.HTML">SALE</a></li>
 
-
-
-</style>
-
-<body>
-<!-- navbar start -->
-<nav class="navbar">
-    <div class="logo"><img src="./Untitled.png" alt="" width=" 120px"></div>
-    
-    <ul class="nav-links">
-        <li><a href="./SALE.HTML">SALE</a></li>
-        
-        <li class="dropdown">
+          <li class="dropdown">
             <a href="./STATIONARY.HTML" class="dropbtn">STATIONARY ▾</a>
             <ul class="dropdown-content">
-                <li><a href="./PENS.HTML">PENS</a></li>
-                <li><a href="./MARKERS.HTML">MARKERS</a></li>
-                <li><a href="./COLOR.HTML">COLORS</a></li>
-                <li><a href="./ERASER.HTML">ERASERS</a></li>
-                <li><a href="./CHAT.HTML">CHAT PAPERS</a></li>
-                <li><a href="./SHEET.HTML">COMPUTER SHEETS</a></li>
-                <li><a href="./SHOPNER.HTML">SHOPNERS</a></li>
+              <li><a href="./PENS.HTML">PENS</a></li>
+              <li><a href="./MARKERS.HTML">MARKERS</a></li>
+              <li><a href="./COLOR.HTML">COLORS</a></li>
+              <li><a href="./ERASER.HTML">ERASERS</a></li>
+              <li><a href="./CHAT.HTML">CHAT PAPERS</a></li>
+              <li><a href="./SHEET.HTML">COMPUTER SHEETS</a></li>
+              <li><a href="./SHOPNER.HTML">SHOPNERS</a></li>
             </ul>
-        </li>
-        <li class="dropdown">
+          </li>
+          <li class="dropdown">
             <a href="./BRANDS.HTML" class="dropbtn">BRANDS ▾</a>
             <ul class="dropdown-content">
-            <li><a href="./DOLLAR.HTML">DOLLAR $</a></li>
-            <li><a href="./PAINO.HTML">PIANO</a></li>
-            <li><a href="./DUX.HTML">DUX </a></li>
-            <li><a href="./dom.html">DOM</a></li>
-            <li><a href="./NATRAJ.HTML">NATRAJ</a></li>
+              <li><a href="./DOLLAR.HTML">DOLLAR $</a></li>
+              <li><a href="./PAINO.HTML">PIANO</a></li>
+              <li><a href="./DUX.HTML">DUX </a></li>
+              <li><a href="./dom.html">DOM</a></li>
+              <li><a href="./NATRAJ.HTML">NATRAJ</a></li>
             </ul>
-        </li>
-        <li><a href="./BAGS.HTML">ABOUT</a></li>
-        <li><a href="./ACCESSORIES.HTML">ACCCESSORIES</a></li>
+          </li>
+          <li><a href="./BAGS.HTML">ABOUT</a></li>
+          <li><a href="./ACCESSORIES.HTML">ACCCESSORIES</a></li>
 
-        <li class="dropdown">
+          <li class="dropdown">
             <a href="./PRICES.HTML" class="drobtn">PRICES ▾</a>
             <ul class="dropdown-content">
-                <li><a href="./HIGHPRICES.HTML">HIGH PRICES</a></li>
-                <li><a href="./LOWPRICE.HTML">LOW PRICES</a></li>
+              <li><a href="./HIGHPRICES.HTML">HIGH PRICES</a></li>
+              <li><a href="./LOWPRICE.HTML">LOW PRICES</a></li>
             </ul>
-        </li>
-        <li><a href="./CONTACT.HTML">Contact</a></li>
+          </li>
+          <li><a href="./CONTACT.HTML">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
 
-    </ul>
-</nav>
 
-<!-- navbar end -->
- 
+<!-- companies-animation -->
 
-<div class="container-fluid">                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
-    <div class="row">
-        <div class="col-12">
-            <div id="carouselExampleDark" class="carousel carousel-dark slide">
-  <div class="carousel-indicators">
-    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
-  </div>
-  <div class="carousel-inner">
-    <div class="carousel-item active" data-bs-interval="10000">
-      <img src="./assests/slaide .1.jpeg" class="d-block w-100 img-fluid" alt="..." style="max-height: 470px;">
-      <div class="carousel-caption d-none d-md-block">
-        <h5 >First slide label</h5> 
-        <!-- <p style="font-size: 35px; color: white; font-style: italic;">Universal Stationary supports schools, offices, and businesses products.</p> -->
+<div class="marquee-section">
+
+    <h2>Stationaries <span>Top Brands</span></h2>
+    <div class="line"></div>
+
+    <div class="track">
+      <div class="inner">
+
+        <div class="logo"><i style="background:#fff0f1"></i><span>DOLLAR</span></div>
+        <div class="logo"><i style="background:#f0f4ff"></i><span>INDUS PENCIL</span></div>
+        <div class="logo"><i style="background:#f0fff4"></i><span>ORO </span></div>
+        <div class="logo"><i style="background:#fff8e1"></i><span>NAFEES STATIONARY</span></div>
+        <div class="logo"><i style="background:#f1fff4"></i><span>DUX</span></div>
+
+        <!-- duplicate for seamless loop -->
+        <div class="logo"><i style="background:#fff0f1"></i><span>DOLLAR</span></div>
+        <div class="logo"><i style="background:#f0f4ff"></i><span>INDUS PENCIL</span></div>
+        <div class="logo"><i style="background:#f0fff4"></i><span>ORO</span></div>
+        <div class="logo"><i style="background:#fff8e1"></i><span>NAFEES STATIONARY</span></div>
+        <div class="logo"><i style="background:#f1fff4"></i><span>DUX</span></div>
+
       </div>
     </div>
-    <div class="carousel-item" data-bs-interval="2000">
-      <img src="./assests/slider.2.jpeg" class="d-block w-100 img-fluid" alt="..." style="max-height: 470px;">
-      <div class="carousel-caption d-none d-md-block">
-        <h5 >Second slide label</h5>
-        <!-- <p style="font-size: 35px; font-style: italic;">Universal Stationary supports schools, offices, and businesses products.</p> -->
+
+  </div>
+
+
+
+
+
+
+
+
+
+    <h1
+      style="
+        text-align: center;
+        font-size: 70px;
+        font-family: Impact;
+        font-weight: 20px;
+        font-style: 20px;
+        border-bottom: 4px solid red;
+margin-left: 170px;        color: black;
+        margin-top: 2px;
+        width: 110px;
+      "
+    >
+      PRODUCTS
+    </h1>
+
+    <!-- <div class="container" id="card">
+        <div class="row" id="myrow"></div>
+      </div>
+    </div> -->
+
+    <!-- cards-sections -->
+
+    <div class="products">
+      <div class="card">
+        <img src="./assests/dux-box.jpg" alt="Watch" />
+        <div class="card-info">
+          <span class="badge">New</span>
+          <div class="tag">Box</div>
+          <h2>Compass Box</h2>
+          <p>
+            A clean everyday geometry box with a stainless steel band and all
+            equipments.
+          </p>
+        </div>
+        <div class="card-bottom">
+          <div class="price">
+            <span>RS 180</span>
+            <span>RS 150</span>
+          </div>
+          <button class="button">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="./assests/accessory .12.jpeg" alt="Perfume" />
+        <div class="card-info">
+          <span class="badge">Hot</span>
+          <div class="tag">Pens</div>
+          <h2>Dollar's Ink Pen</h2>
+          <p>
+            Bold and lasting Pen with hints of Ink and amber. Great for any
+            occasion.
+          </p>
+        </div>
+        <div class="card-bottom">
+          <div class="price">
+            <span>RS 50</span>
+            <span>RS 30</span>
+          </div>
+          <button class="button">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="./assests/accessory .11.jpeg" alt="Shoes" />
+        <div class="card-info">
+          <span class="badge">Sale</span>
+          <div class="tag">Eraser</div>
+          <h2>Dollar's Eraser</h2>
+          <p>
+            Lightweight running Eraser built for comfort and removal of any
+            surface.
+          </p>
+        </div>
+        <div class="card-bottom">
+          <div class="price">
+            <span>RS:10</span>
+            <span>RS:5</span>
+          </div>
+          <button class="button">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="./assests/accessory .10.jpeg" alt="Bag" />
+        <div class="card-info">
+          <span class="badge">Limited</span>
+          <div class="tag">Crayons</div>
+          <h2>Dollar's Crayons</h2>
+          <p>
+            Full-grain Dollar's Crayon with a laptop sleeve. Durable and stylish
+            for daily use.
+          </p>
+        </div>
+        <div class="card-bottom">
+          <div class="price">
+            <span>RS:100</span>
+            <span>RS:80</span>
+          </div>
+          <button class="button">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="./assests/accessory .9.jpeg" alt="Bag" />
+        <div class="card-info">
+          <span class="badge">Limited</span>
+          <div class="tag">Water Bottles</div>
+          <h2>Stainless Bottlesk</h2>
+          <p>
+            Full-grain Stainless Bottle with a warmer sleeve. Durable and
+            stylish for daily use.
+          </p>
+        </div>
+        <div class="card-bottom">
+          <div class="price">
+            <span>RS:200</span>
+            <span>RS:160</span>
+          </div>
+          <button class="button">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="./assests/accessory .8.jpeg" alt="Bag" />
+        <div class="card-info">
+          <span class="badge">Limited</span>
+          <div class="tag">Tapes</div>
+          <h2>Dollar's Tapes</h2>
+          <p>
+            Full-grain leather bag with a laptop sleeve. Durable and stylish for
+            daily use.
+          </p>
+        </div>
+        <div class="card-bottom">
+          <div class="price">
+            <span>RS:50</span>
+            <span>RS:40</span>
+          </div>
+          <button class="button">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="./assests/accessory .4.jpeg" alt="Bag" />
+        <div class="card-info">
+          <span class="badge">Limited</span>
+          <div class="tag">Staplers</div>
+          <h2>Dollar's Staplar</h2>
+          <p>
+            Full-grain leather bag with a laptop sleeve. Durable and stylish for
+            daily use.
+          </p>
+        </div>
+        <div class="card-bottom">
+          <div class="price">
+            <span>RS:120</span>
+            <span>RS:100</span>
+          </div>
+          <button class="button">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="./assests/accessory .6.jpeg" alt="Bag" />
+        <div class="card-info">
+          <span class="badge">Limited</span>
+          <div class="tag">Sticky Notes</div>
+          <h2>Premium Sticky Notes</h2>
+          <p>
+            Full-grain leather bag with a laptop sleeve. Durable and stylish for
+            daily use.
+          </p>
+        </div>
+        <div class="card-bottom">
+          <div class="price">
+            <span>RS:70</span>
+            <span>RS:60</span>
+          </div>
+          <button class="button">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="./assests/accessory .5.jpeg" alt="Bag" />
+        <div class="card-info">
+          <span class="badge">Limited</span>
+          <div class="tag">Punch Machine</div>
+          <h2>Premium Punch Machines</h2>
+          <p>
+            Full-grain leather bag with a laptop sleeve. Durable and stylish for
+            daily use.
+          </p>
+        </div>
+        <div class="card-bottom">
+          <div class="price">
+            <span>RS:200</span>
+            <span>RS:180</span>
+          </div>
+          <button class="button">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="./assests/accessory .7.jpeg" alt="Bag" />
+        <div class="card-info">
+          <span class="badge">Limited</span>
+          <div class="tag">Glue Sticks</div>
+          <h2>ORO's Glue Stick</h2>
+          <p>
+            Full-grain leather bag with a laptop sleeve. Durable and stylish for
+            daily use.
+          </p>
+        </div>
+        <div class="card-bottom">
+          <div class="price">
+            <span>RS:60</span>
+            <span>RS:50</span>
+          </div>
+          <button class="button">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="./assests/accessory .3.jpeg" alt="Bag" />
+        <div class="card-info">
+          <span class="badge">Limited</span>
+          <div class="tag">Computer Sheets</div>
+          <h2>WaterProof Computer Sheets</h2>
+          <p>
+            Full-grain leather bag with a laptop sleeve. Durable and stylish for
+            daily use.
+          </p>
+        </div>
+        <div class="card-bottom">
+          <div class="price">
+            <span>RS120</span>
+            <span>RS100</span>
+          </div>
+          <button class="button">Add to Cart</button>
+        </div>
+      </div>
+
+
+      <div class="card">
+        <img src="./assests/accessory .1.jpeg" alt="Bag" />
+        <div class="card-info">
+          <span class="badge">Limited</span>
+          <div class="tag">Bags</div>
+          <h2>Leather Backpack</h2>
+          <p>
+            Full-grain leather bag with a laptop sleeve. Durable and stylish for
+            daily use.
+          </p>
+        </div>
+        <div class="card-bottom">
+          <div class="price">
+            <span>RS:1200</span>
+            <span>RS:1100</span>
+          </div>
+          <button class="button">Add to Cart</button>
+        </div>
       </div>
     </div>
-    <div class="carousel-item">
-      <img src="./assests/slider. 3.jpeg" class="d-block w-100 img-fluid" alt="..." style="max-height: 470px;">
-      <div class="carousel-caption d-none d-md-block">
-        <h5>Third slide label</h5>
-        <!-- <p style="font-size: 35px; font-style: italic;">Universal Stationary supports schools, offices, and businesses products.</p>
-      </div> -->
+
+      <h1
+      style="
+        text-align: center;
+        font-size: 70px;
+        font-family: Impact;
+        font-weight: 20px;
+        font-style: 20px;
+        border-bottom: 4px solid red;
+margin-left: 170px;      
+  color: black;
+        margin-top: 1080px;
+        width: 220px;
+      "
+    >
+      Featured <span class="header-2 product" style="margin-left:130px;
+      font-family: Impact;
+position: relative; 
+top: -20px;     ">Product</span>
+    </h1>
+
+<!-- showcase -->
+
+<div class="showcase">
+
+    <!-- Card 1 -->
+    <div class="showcase-card" id="first-showcase">
+      <div class="showcase-img">
+        <span class="img-badge">New</span>
+        <img src="./assests/dux-box.jpg" alt="Compass Box" />
+      </div>
+      <div class="showcase-info">
+        <div class="tag">Box</div>
+        <h2>Compass Box</h2>
+        <p>A clean everyday geometry box with a stainless steel band and all required tools. Built for precision and durability — perfect for students and professionals alike.</p>
+        <div class="info-divider"></div>
+        <div class="price">
+          <span>RS 180</span>
+          <span>RS 150</span>
+        </div>
+        <button class="button">Add to Cart</button>
+      </div>
     </div>
+
+    <!-- Card 2: image right (reversed) -->
+    <div class="showcase-card reverse " id="second-showcase">
+      <div class="showcase-img">
+        <span class="img-badge">Sale</span>
+        <img src="https://images.unsplash.com/photo-1585776245991-cf89dd7fc73a?w=700&q=80" alt="Premium Notebook" />
+      </div>
+      <div class="showcase-info">
+        <div class="tag">Stationery</div>
+        <h2>Premium Notebook</h2>
+        <p>Smooth 100gsm pages, lay-flat binding, and a minimalist cover design. The notebook that keeps up with every idea you have throughout the day.</p>
+        <div class="info-divider"></div>
+        <div class="price">
+          <span>RS 350</span>
+          <span>RS 280</span>
+        </div>
+        <button class="button">Add to Cart</button>
+      </div>
+    </div>
+
+    
+
   </div>
-  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-</div>
-        </div>
-    </div>
-</div>
 
 
 
-<h1 style="text-align: center; font-size: 90px; font-weight: 50px; font-style: initial; border-bottom: 1px solid; margin-left: 400px; margin-right: 400px; color: white;">PRODUCTS</h1>
 
 
-  <div class="container" id="card">
-    <div class="row" id="myrow">
-       
-      
-        </div>
-    </div>
- </div>
- <script>
-    let html = "";
 
-    fetch('data.json')
-    .then(response => response.json())
-    .then(json =>{
-        for(let  value of json){
-            html +=  ` <div class="col-4  mb-3">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- <script>
+      let html = "";
+
+      fetch("data.json")
+        .then((response) => response.json())
+        .then((json) => {
+          for (let value of json) {
+            html += ` <div class="col-4  mb-3">
         <div class="card" style="width: 18rem; ">
   <img src="${value.p_image}" class="card-img-top" alt="..."heigth= "200">
   <div class="card-body">
@@ -162,23 +465,15 @@ footer {
     <a href="somewhere.html" class="btn btn-primary">Go somewhere</a>
   </div>
 </div>
-</div>`
+</div>`;
+          }
 
+          document.getElementById("myrow").innerHTML = html;
+        });
+    </script> -->
+    <script src="./jquery-4.0.0.min.js"></script>
 
-        }
-
-        document.getElementById('myrow').innerHTML= html;
-    })
-   
-</script>
-
-<script src="./bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
-<script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
-
-
-<footer>
-    <p>© 2026 Universal Stationary. All Rights Reserved.</p>
-</footer>
-
-</body>
+    <script src="./bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+    <script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  </body>
 </html>
