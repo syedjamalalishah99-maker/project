@@ -12,12 +12,13 @@
 
     <link
       rel="stylesheet"
-      href="./bootstrap-5.3.8-dist/css/bootstrap.min.css"
-    />
+      href="./bootstrap-5.3.8-dist/css/bootstrap.min.css"/>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
   </head>
 
   <body>
-    
+    <!-- navbar -->
 <div style="position: relative;">
 
   <nav class="navbar navbar-expand-lg">
@@ -35,31 +36,35 @@
         <ul class="navbar-nav mx-auto gap-1">
 
           <li class="nav-item">
-            <a class="nav-link active" href="#">Home</a>
+            <a class="nav-link active" href="index.html">Home</a>
           </li>
 
           <li class="nav-item">
-            <a class="nav-link" href="#">About</a>
+            <a class="nav-link" href="about.HTML">About</a>
           </li>
 
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Products</a>
             <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="#">Dollar's Notebook</a></li>
-              <li><a class="dropdown-item" href="#">Pens & Markers</a></li>
-              <li><a class="dropdown-item" href="#">Art Supplies</a></li>
-              <li><a class="dropdown-item" href="#">Glue Sticks</a></li>
-              <li><a class="dropdown-item" href="#">Leather Bags</a></li>
+              <li><a class="dropdown-item" href="DOLLAR.HTML">Notebook</a></li>
+              <li><a class="dropdown-item" href="PENS.HTML">Pens & Markers</a></li>
+              <li><a class="dropdown-item" href="art-supplies.html">Art Supplies</a></li>
+              <li><a class="dropdown-item" href="office.html">Office Essentials</a></li>
+              <li><a class="dropdown-item" href="gift-sets.html"> Gift Sets</a></li>
             </ul>
           </li>
 
           <li class="nav-item">
-            <a class="nav-link" href="#">Contact</a>
+            <a class="nav-link" href="CONTACT.HTML">Contact</a>
           </li>
 
         </ul>
+        <div class="d-flex align-items-center gap-2 mt-2 mt-lg-0">
+          <a href="login.html" class="btn-login">Login</a>
+          <a href="signup.html" class="btn-signup">Sign Up</a>
+<a href="#" class="btn-cart" id="cartBtn">🛒 Cart (0)</a>          </div>
 
-<a href="#" class="btn-cart" id="cartBtn">🛒 Cart (0)</a>      </div>
+    </div>
 
     </div>
   </nav>
@@ -131,534 +136,1126 @@
   </div>
 
 
+  <!-- ── CATEGORIES -->
+ 
+<section class="categories-section">
+    <div class="container">
 
+      <div class="sec-label">Browse Categories</div>
+      <h2 class="sec-title">Shop by <span>Category</span></h2>
+      <p class="sec-sub">Everything you need for school, office and art — all in one place</p>
 
+      <div class="row g-3">
 
-
-
-
-
-    <h1 class="section-title products-title">PRODUCTS</h1>
-
-    <!-- <div class="container" id="card">
-        <div class="row" id="myrow"></div>
-      </div>
-    </div> -->
-
-    <!-- cards-sections -->
-
-    <div class="products">
-      <div class="card">
-        <img src="./assests/dux-box.jpg" alt="Watch" />
-        <div class="card-info">
-          <span class="badge">New</span>
-          <div class="tag">Box</div>
-          <h2>Compass Box</h2>
-          <p>
-            A clean everyday geometry box with a stainless steel band and all
-            equipments.
-          </p>
+        <div class="col-6 col-sm-4 col-lg">
+          <a href="DOLLAR.HTML" class="cat-card">
+            <img src="./assests/notebooks/book-3.avif" alt="Notebooks" />
+            <div class="cat-info">
+              <h6>Notebooks</h6>
+              <p>Journals & planners</p>
+              <span>Shop now →</span>
+            </div>
+          </a>
         </div>
-        <div class="card-bottom">
-          <div class="price">
-            <span>RS 180</span>
-            <span>RS 150</span>
-          </div>
-          <button class="button"
 
-          data-bs-toggle="modal"
-    data-bs-target="#cartModal"
-    data-img="./assests/dux-box.jpg"
-    data-badge="New"
-    data-tag="Box"
-    data-name="Compass Box"
-    data-desc="A clean everyday geometry box with all required tools."
-    data-old="RS 180"
-    data-newprice="RS 150"
-    onclick="addToCart()"
+        <div class="col-6 col-sm-4 col-lg">
+          <a href="pens.html" class="cat-card">
+            <img src="./assests/pens/pen-5.avif" alt="Pens" />
+            <div class="cat-info">
+              <h6>Pens & Markers</h6>
+              <p>Gel, ball & fine liner</p>
+              <span>Shop now →</span>
+            </div>
+          </a>
+        </div>
 
+        <div class="col-6 col-sm-4 col-lg">
+          <a href="art-supplies.html" class="cat-card">
+            <img src="./assests/art-products/Oil Pastel Set.avif" alt="Art" />
+            <div class="cat-info">
+              <h6>Art Supplies</h6>
+              <p>Paints, brushes & more</p>
+              <span>Shop now →</span>
+            </div>
+          </a>
+        </div>
 
-          >Add to Cart</button>
+        <div class="col-6 col-sm-4 col-lg">
+          <a href="office.html" class="cat-card">
+            <img src="./assests/office essentials/File Folder Pack.avif" alt="Office" />
+            <div class="cat-info">
+              <h6>Office Essentials</h6>
+              <p>Keep your desk tidy</p>
+              <span>Shop now →</span>
+            </div>
+          </a>
         </div>
-      </div>
 
-      <div class="card">
-        <img src="./assests/accessory .12.jpeg" alt="Perfume" />
-        <div class="card-info">
-          <span class="badge">Hot</span>
-          <div class="tag">Pens</div>
-          <h2>Dollar's Ink Pen</h2>
-          <p>
-            Bold and lasting Pen with hints of Ink and amber. Great for any
-            occasion.
-          </p>
+        <div class="col-6 col-sm-4 col-lg">
+          <a href="gift-sets.html" class="cat-card">
+            <img src="./assests/gift-items/Student Starter Kit.avif" alt="Gift Sets" />
+            <div class="cat-info">
+              <h6>Gift Sets</h6>
+              <p>Perfect for gifting</p>
+              <span>Shop now →</span>
+            </div>
+          </a>
         </div>
-        <div class="card-bottom">
-          <div class="price">
-            <span>RS 50</span>
-            <span>RS 30</span>
-          </div>
 
-          <button class="button" onclick="addToCart()" data-bs-toggle="modal"
-    data-bs-target="#cartModal"
-    data-img="./assests/accessory .12.jpeg"
-    data-badge="New"
-    data-tag="Box"
-    data-name="Dollar's Ink Pen"
-    data-desc="  Bold and lasting Pen with hints of Ink and amber. Great for any
-            occasion."
-    data-old="RS 50"
-    data-newprice="RS 30">Add to Cart</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <img src="./assests/accessory .11.jpeg" alt="Shoes" />
-        <div class="card-info">
-          <span class="badge">Sale</span>
-          <div class="tag">Eraser</div>
-          <h2>Dollar's Eraser</h2>
-          <p>
-            Lightweight running Eraser built for comfort and removal of any
-            surface.
-          </p>
-        </div>
-        <div class="card-bottom">
-          <div class="price">
-            <span>RS:10</span>
-            <span>RS:5</span>
-          </div>
-          <button class="button" onclick="addToCart()" data-bs-toggle="modal"
-    data-bs-target="#cartModal"
-    data-img="./assests/accessory .11.jpeg"
-    data-badge="Sale"
-    data-tag="Eraser"
-    data-name="Dollar's Eraser"
-    data-desc=" Lightweight running Eraser built for comfort and removal of any
-            surface."
-    data-old="RS 10"
-    data-newprice="RS 5">Add to Cart</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <img src="./assests/accessory .10.jpeg" alt="Bag" />
-        <div class="card-info">
-          <span class="badge">Limited</span>
-          <div class="tag">Crayons</div>
-          <h2>Dollar's Crayons</h2>
-          <p>
-            Full-grain Dollar's Crayon with a laptop sleeve. Durable and stylish
-            for daily use.
-          </p>
-        </div>
-        <div class="card-bottom">
-          <div class="price">
-            <span>RS:100</span>
-            <span>RS:80</span>
-          </div>
-          <button class="button" 
-          onclick="addToCart()"
-          
-          data-bs-toggle="modal"
-    data-bs-target="#cartModal"
-    data-img="./assests/accessory .10.jpeg"
-    data-badge="Limited"
-    data-tag="Crayons"
-    data-name="Dollar's Crayons"
-    data-desc="   Full-grain Dollar's Crayon with a laptop sleeve. Durable and stylish for daily use."
-    data-old="RS 100"
-    data-newprice="RS 80"
-          >Add to Cart</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <img src="./assests/accessory .9.jpeg" alt="Bag" />
-        <div class="card-info">
-          <span class="badge">Limited</span>
-          <div class="tag">Water Bottles</div>
-          <h2>Stainless Bottle</h2>
-          <p>
-            Full-grain Stainless Bottle with a warmer sleeve. Durable and
-            stylish for daily use.
-          </p>
-        </div>
-        <div class="card-bottom">
-          <div class="price">
-            <span>RS:200</span>
-            <span>RS:160</span>
-          </div>
-          <button class="button"
-          onclick="addToCart()"
-             data-bs-toggle="modal"
-    data-bs-target="#cartModal"
-    data-img="./assests/accessory .9.jpeg"
-    data-badge="Limited"
-    data-tag="Water Bottles"
-    data-name="Stainless Bottlesk"
-    data-desc="   Full-grain Stainless Bottle with a warmer sleeve. Durable and
-            stylish for daily use."
-    data-old="RS 200"
-    data-newprice="RS 160"
-          
-          >Add to Cart</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <img src="./assests/accessory .8.jpeg" alt="Bag" />
-        <div class="card-info">
-          <span class="badge">Limited</span>
-          <div class="tag">Tapes</div>
-          <h2>Dollar's Tapes</h2>
-          <p>
-            Full-grain leather bag with a laptop sleeve. Durable and stylish for
-            daily use.
-          </p>
-        </div>
-        <div class="card-bottom">
-          <div class="price">
-            <span>RS:50</span>
-            <span>RS:40</span>
-          </div>
-          <button class="button"
-          onclick="addToCart()"
-          data-bs-toggle="modal"
-    data-bs-target="#cartModal"
-    data-img="./assests/accessory .8.jpeg"
-    data-badge="Limited"
-    data-tag="Tapes"
-    data-name="Dollar's Tapes"
-    data-desc="   Full-grain Stainless Bottle with a warmer sleeve. Durable and
-            stylish for daily use."
-    data-old="RS 50"
-    data-newprice="RS 40"
-          
-          >Add to Cart</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <img src="./assests/accessory .4.jpeg" alt="Bag" />
-        <div class="card-info">
-          <span class="badge">Limited</span>
-          <div class="tag">Staplers</div>
-          <h2>Dollar's Staplar</h2>
-          <p>
-            Full-grain leather bag with a laptop sleeve. Durable and stylish for
-            daily use.
-          </p>
-        </div>
-        <div class="card-bottom">
-          <div class="price">
-            <span>RS:120</span>
-            <span>RS:100</span>
-          </div>
-          <button class="button"
-          onclick="addToCart()"
-          data-bs-toggle="modal"
-    data-bs-target="#cartModal"
-    data-img="./assests/accessory .4.jpeg"
-    data-badge="Limited"
-    data-tag="Staplers"
-    data-name="Dollar's Staplar"
-    data-desc="   Full-grain Stainless Bottle with a warmer sleeve. Durable and
-            stylish for daily use."
-    data-old="RS 120"
-    data-newprice="RS 100"
-          
-          >Add to Cart</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <img src="./assests/accessory .6.jpeg" alt="Bag" />
-        <div class="card-info">
-          <span class="badge">Limited</span>
-          <div class="tag">Sticky Notes</div>
-          <h2>Premium Sticky Notes</h2>
-          <p>
-            Full-grain leather bag with a laptop sleeve. Durable and stylish for
-            daily use.
-          </p>
-        </div>
-        <div class="card-bottom">
-          <div class="price">
-            <span>RS:70</span>
-            <span>RS:60</span>
-          </div>
-          <button class="button"
-          onclick="addToCart()"
-              data-bs-toggle="modal"
-    data-bs-target="#cartModal"
-    data-img="./assests/accessory .6.jpeg"
-    data-badge="Limited"
-    data-tag="Sticky Notes"
-    data-name="Premium Sticky Notes"
-    data-desc="   Full-grain Stainless Bottle with a warmer sleeve. Durable and
-            stylish for daily use."
-    data-old="RS 70"
-    data-newprice="RS 60"
-          
-          >Add to Cart</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <img src="./assests/accessory .5.jpeg" alt="Bag" />
-        <div class="card-info">
-          <span class="badge">Limited</span>
-          <div class="tag">Punch Machine</div>
-          <h2>Premium Punch Machines</h2>
-          <p>
-            Full-grain leather bag with a laptop sleeve. Durable and stylish for
-            daily use.
-          </p>
-        </div>
-        <div class="card-bottom">
-          <div class="price">
-            <span>RS:200</span>
-            <span>RS:180</span>
-          </div>
-          <button class="button" 
-          onclick="addToCart()"
-           data-bs-toggle="modal"
-    data-bs-target="#cartModal"
-    data-img="./assests/accessory .5.jpeg"
-    data-badge="Limited"
-    data-tag="Punch Machine"
-    data-name="Premium Punch Machines"
-    data-desc="   Full-grain Stainless Bottle with a warmer sleeve. Durable and
-            stylish for daily use."
-    data-old="RS 200"
-    data-newprice="RS 180"
-          
-          >Add to Cart</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <img src="./assests/accessory .7.jpeg" alt="Bag" />
-        <div class="card-info">
-          <span class="badge">Limited</span>
-          <div class="tag">Glue Sticks</div>
-          <h2>ORO's Glue Stick</h2>
-          <p>
-            Full-grain leather bag with a laptop sleeve. Durable and stylish for
-            daily use.
-          </p>
-        </div>
-        <div class="card-bottom">
-          <div class="price">
-            <span>RS:60</span>
-            <span>RS:50</span>
-          </div>
-          <button class="button" 
-          onclick="addToCart()"
-             data-bs-toggle="modal"
-    data-bs-target="#cartModal"
-    data-img="./assests/accessory .7.jpeg"
-    data-badge="Limited"
-    data-tag="Glue Sticks"
-    data-name="ORO's Glue Stick"
-    data-desc="   Full-grain Stainless Bottle with a warmer sleeve. Durable and
-            stylish for daily use."
-    data-old="RS 60"
-    data-newprice="RS 50"
-          >Add to Cart</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <img src="./assests/accessory .3.jpeg" alt="Bag" />
-        <div class="card-info">
-          <span class="badge">Limited</span>
-          <div class="tag">Computer Sheets</div>
-          <h2>WaterProof Computer Sheets</h2>
-          <p>
-            Full-grain leather bag with a laptop sleeve. Durable and stylish for
-            daily use.
-          </p>
-        </div>
-        <div class="card-bottom">
-          <div class="price">
-            <span>RS120</span>
-            <span>RS100</span>
-          </div>
-          <button class="button"
-          onclick="addToCart()"
-          data-bs-toggle="modal"
-    data-bs-target="#cartModal"
-    data-img="./assests/accessory .3.jpeg"
-    data-badge="Limited"
-    data-tag="Computer Sheets"
-    data-name="WaterProof Computer Sheets"
-    data-desc="   Full-grain Stainless Bottle with a warmer sleeve. Durable and
-            stylish for daily use."
-    data-old="RS 120"
-    data-newprice="RS 100"
-          >Add to Cart</button>
-        </div>
-      </div>
-
-
-      <div class="card">
-        <img src="./assests/accessory .1.jpeg" alt="Bag" />
-        <div class="card-info">
-          <span class="badge">Limited</span>
-          <div class="tag">Bags</div>
-          <h2>Leather Backpack</h2>
-          <p>
-            Full-grain leather bag with a laptop sleeve. Durable and stylish for
-            daily use.
-          </p>
-        </div>
-        <div class="card-bottom">
-          <div class="price">
-            <span>RS:1200</span>
-            <span>RS:1100</span>
-          </div>
-          <button class="button"
-          onclick="addToCart()"
-          data-bs-toggle="modal"
-    data-bs-target="#cartModal"
-    data-img="./assests/accessory .3.jpeg"
-    data-badge="Limited"
-    data-tag="Bags"
-    data-name="Leather Backpack"
-    data-desc="   Full-grain Stainless Bottle with a warmer sleeve. Durable and
-            stylish for daily use."
-    data-old="RS 1200"
-    data-newprice="RS 1100"
-          
-          >Add to Cart</button>
-        </div>
       </div>
     </div>
+  </section>
 
-      <h1 class="section-title featured-title">
-        Featured <span class="section-subtitle">Product</span>
-      </h1>
 
-<!-- showcase -->
 
-<div class="showcase">
 
-  
-  <!-- Card 1: image right (reversed) -->
-  <div class="showcase-card reverse " id="second-showcase">
-    <div class="showcase-img">
-      <span class="img-badge">Sale</span>
-      <img src="./assests/accessory .9.jpeg" alt="Premium Notebook" />
-    </div>
-    <div class="showcase-info">
-      <div class="tag">Limited</div>
-      <h2>Water Bottles</h2>
-      <p> Full-grain Stainless Bottle with a warmer sleeve. Durable and
-        stylish for daily use.Built for precision and durability — perfect for students and professionals alike."</p>
-        <div class="info-divider"></div>
-        <div class="price">
-          <span>RS 350</span>
-          <span>RS 280</span>
+<!-- products-rows -->
+<section class="row-section">
+    <div class="container">
+
+      <div class="row-head">
+        <div class="row-head-left">
+          <div class="row-label">📓 Notebooks & Journals</div>
+          <h2 class="row-title">Top <span>Picks</span> for You</h2>
         </div>
-        <button class="button"
-        
-        data-bs-toggle="modal"
-        data-bs-target="#cartModal"
-        data-img="./assests/accessory .9.jpeg"
-        data-badge="Limited"
-        data-tag="Water Bottles"
-        data-name="Stainless Bottlesk"
-        data-desc="   Full-grain Stainless Bottle with a warmer sleeve. Durable and
-        stylish for daily use.
-        Built for precision and durability — perfect for students and professionals alike."
-        data-old="RS 200"
-        data-newprice="RS 160"
-        
-        >Add to Cart</button>
+        <a href="notebooks.html" class="view-all">View All <span>→</span></a>
       </div>
-    </div>
-    
-    <!-- Card 2 -->
-    <div class="showcase-card" id="first-showcase">
-      <div class="showcase-img">
-        <span class="img-badge">New</span>
-        <img src="./assests/dux-box.jpg" alt="Compass Box" />
-      </div>
-      <div class="showcase-info">
-        <div class="tag">Box</div>
-        <h2>Compass Box</h2>
-        <p>A clean everyday geometry box with a stainless steel band and all required tools. Built for precision and durability — perfect for students and professionals alike.</p>
-        <div class="info-divider"></div>
-        <div class="price">
-          <span>RS 180</span>
-          <span>RS 150</span>
-        </div>
-        <button class="button"
-        
-          data-bs-toggle="modal"
-    data-bs-target="#cartModal"
-    data-img="./assests/dux-box.jpg"
-    data-badge="New"
-    data-tag="Box"
-    data-name="Compass Box"
-    data-desc="A clean everyday geometry box with a stainless steel band and all required tools. Built for precision and durability — perfect for students and professionals alike."
-    data-old="RS 180"
-    data-newprice="RS 150">Add to Cart</button>
-      </div>
-    </div>
-    
 
-  </div>
-          
+      <div class="slider-wrap">
+        <button class="sl-btn sl-left" onclick="slide('row1',-1)">&#8592;</button>
+        <button class="sl-btn sl-right" onclick="slide('row1',1)">&#8594;</button>
+        <div class="product-slider" id="row1">
 
-
-
-
-
-<!-- modal -->
- <div class="modal fade" id="cartModal" tabindex="-1" aria-hidden="true" >
-  <div class="modal-dialog modal-dialog-centered" >
-    <div class="modal-content" >
-      <div class="modal-body" >
-
-        <!-- Image Side -->
-        <div class="modal-img-side">
-          <span class="modal-img-badge" id="modal-badge">New</span>
-          <img id="modal-img" src="" alt="Product" />
-        </div>
-
-        <!-- Info Side -->
-        <div class="modal-info-side">
-          <button class="modal-close-btn" data-bs-dismiss="modal">✕</button>
-
-          <div>
-            <div class="modal-tag-label" id="modal-tag"></div>
-            <h4 id="modal-name"></h4>
-            <p id="modal-desc"></p>
-          </div>
-
-          <div>
-            <div class="modal-divider"></div>
-            <span class="modal-price-old" id="modal-old"></span>
-            <span class="modal-price-new" id="modal-new"></span>
-
-            <div class="modal-actions">
-              <div class="qty-box">
-                <button id="qty-minus">−</button>
-                <span id="qty-value">1</span>
-                <button id="qty-plus">+</button>
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/notebooks/book-1.avif" alt="Classic Lined Notebook" />
+              <span class="p-badge">Bestseller</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Lined</p>
+              <h5 class="p-name">Classic Lined Notebook</h5>
+              <p class="p-desc">200 pages, smooth writing paper. Perfect for school and office.</p>
+              <div class="p-price">
+                <span class="p-old">RS 250</span>
+                <span class="p-new">RS 180</span>
               </div>
-              <button class="btn-modal-cart" id="modal-add-btn">Add to Cart</button>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/notebooks/book-1.avif"
+                  data-badge="Bestseller" data-tag="Lined"
+                  data-name="Classic Lined Notebook"
+                  data-desc="200 pages, smooth writing paper. Perfect for school and office."
+                  data-old="RS 250" data-newprice="RS 180">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/notebooks/book-1.avif"
+                  data-name="Classic Lined Notebook"
+                  data-desc="200 pages, smooth writing paper. Perfect for school and office."
+                  data-old="RS 250" data-newprice="RS 180">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/notebooks/book-2.avif" alt="Spiral Notebook A5" />
+              <span class="p-badge">New</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Spiral</p>
+              <h5 class="p-name">Spiral Notebook A5</h5>
+              <p class="p-desc">Flexible spiral binding, 150 pages, great for students.</p>
+              <div class="p-price">
+                <span class="p-old">RS 200</span>
+                <span class="p-new">RS 150</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/notebooks/book-2.avif"
+                  data-badge="New" data-tag="Spiral"
+                  data-name="Spiral Notebook A5"
+                  data-desc="Flexible spiral binding, 150 pages, great for students."
+                  data-old="RS 200" data-newprice="RS 150">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/notebooks/book-2.avif"
+                  data-name="Spiral Notebook A5"
+                  data-desc="Flexible spiral binding, 150 pages, great for students."
+                  data-old="RS 200" data-newprice="RS 150">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/notebooks/book-3.avif" alt="Dotted Bullet Journal" />
+              <span class="p-badge">Popular</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Dotted</p>
+              <h5 class="p-name">Dotted Bullet Journal</h5>
+              <p class="p-desc">Dotted grid pages, hardcover, ideal for bullet journaling.</p>
+              <div class="p-price">
+                <span class="p-old">RS 400</span>
+                <span class="p-new">RS 320</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/notebooks/book-3.avif"
+                  data-badge="Popular" data-tag="Dotted"
+                  data-name="Dotted Bullet Journal"
+                  data-desc="Dotted grid pages, hardcover, ideal for bullet journaling."
+                  data-old="RS 400" data-newprice="RS 320">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/notebooks/book-3.avif"
+                  data-name="Dotted Bullet Journal"
+                  data-desc="Dotted grid pages, hardcover, ideal for bullet journaling."
+                  data-old="RS 400" data-newprice="RS 320">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/notebooks/book-4.avif" alt="Leather Cover Journal" />
+              <span class="p-badge">Premium</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Leather</p>
+              <h5 class="p-name">Leather Cover Journal</h5>
+              <p class="p-desc">Faux leather cover, 240 pages, elegant and durable.</p>
+              <div class="p-price">
+                <span class="p-old">RS 700</span>
+                <span class="p-new">RS 550</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/notebooks/book-4.avif"
+                  data-badge="Premium" data-tag="Leather"
+                  data-name="Leather Cover Journal"
+                  data-desc="Faux leather cover, 240 pages, elegant and durable."
+                  data-old="RS 700" data-newprice="RS 550">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/notebooks/book-4.avif"
+                  data-name="Leather Cover Journal"
+                  data-desc="Faux leather cover, 240 pages, elegant and durable."
+                  data-old="RS 700" data-newprice="RS 550">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/notebooks/book-5.avif" alt="Mini Pocket Notebook" />
+              <span class="p-badge">Pocket Size</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Mini</p>
+              <h5 class="p-name">Mini Pocket Notebook</h5>
+              <p class="p-desc">Fits in your pocket, 80 pages, carry it everywhere.</p>
+              <div class="p-price">
+                <span class="p-old">RS 120</span>
+                <span class="p-new">RS 90</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/notebooks/book-5.avif"
+                  data-badge="Pocket Size" data-tag="Mini"
+                  data-name="Mini Pocket Notebook"
+                  data-desc="Fits in your pocket, 80 pages, carry it everywhere."
+                  data-old="RS 120" data-newprice="RS 90">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/notebooks/book-5.avif"
+                  data-name="Mini Pocket Notebook"
+                  data-desc="Fits in your pocket, 80 pages, carry it everywhere."
+                  data-old="RS 120" data-newprice="RS 90">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/notebooks/book-6.avif" alt="Hardcover Notebook" />
+              <span class="p-badge">Durable</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Hardcover</p>
+              <h5 class="p-name">Hardcover Notebook</h5>
+              <p class="p-desc">Strong hardcover, 180 pages, great for everyday use.</p>
+              <div class="p-price">
+                <span class="p-old">RS 350</span>
+                <span class="p-new">RS 280</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/notebooks/book-6.avif"
+                  data-badge="Durable" data-tag="Hardcover"
+                  data-name="Hardcover Notebook"
+                  data-desc="Strong hardcover, 180 pages, great for everyday use."
+                  data-old="RS 350" data-newprice="RS 280">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/notebooks/book-6.avif"
+                  data-name="Hardcover Notebook"
+                  data-desc="Strong hardcover, 180 pages, great for everyday use."
+                  data-old="RS 350" data-newprice="RS 280">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/notebooks/graph-book.avif" alt="Graph Paper Notebook" />
+              <span class="p-badge">For Students</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Graph</p>
+              <h5 class="p-name">Graph Paper Notebook</h5>
+              <p class="p-desc">Grid lines, perfect for maths, engineering and drawing.</p>
+              <div class="p-price">
+                <span class="p-old">RS 220</span>
+                <span class="p-new">RS 170</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/notebooks/graph-book.avif"
+                  data-badge="For Students" data-tag="Graph"
+                  data-name="Graph Paper Notebook"
+                  data-desc="Grid lines, perfect for maths, engineering and drawing."
+                  data-old="RS 220" data-newprice="RS 170">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/notebooks/graph-book.avif"
+                  data-name="Graph Paper Notebook"
+                  data-desc="Grid lines, perfect for maths, engineering and drawing."
+                  data-old="RS 220" data-newprice="RS 170">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/notebooks/book-8.avif" alt="Daily Planner Journal" />
+              <span class="p-badge">Organizer</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Planner</p>
+              <h5 class="p-name">Daily Planner Journal</h5>
+              <p class="p-desc">Dated planner with to-do lists, goals, and habit tracker.</p>
+              <div class="p-price">
+                <span class="p-old">RS 500</span>
+                <span class="p-new">RS 400</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/notebooks/book-8.avif"
+                  data-badge="Organizer" data-tag="Planner"
+                  data-name="Daily Planner Journal"
+                  data-desc="Dated planner with to-do lists, goals, and habit tracker."
+                  data-old="RS 500" data-newprice="RS 400">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/notebooks/book-8.avif"
+                  data-name="Daily Planner Journal"
+                  data-desc="Dated planner with to-do lists, goals, and habit tracker."
+                  data-old="RS 500" data-newprice="RS 400">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
             </div>
           </div>
 
         </div>
       </div>
     </div>
+  </section>
+
+ <section class="row-section">
+    <div class="container">
+
+      <div class="row-head">
+        <div class="row-head-left">
+          <div class="row-label">🖊️ Pens & Markers</div>
+          <h2 class="row-title">Write in <span>Style</span></h2>
+        </div>
+        <a href="pens.html" class="view-all">View All <span>→</span></a>
+      </div>
+
+      <div class="slider-wrap">
+        <button class="sl-btn sl-left" onclick="slide('row2',-1)">&#8592;</button>
+        <button class="sl-btn sl-right" onclick="slide('row2',1)">&#8594;</button>
+        <div class="product-slider" id="row2">
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/pens/pen-1.avif" alt="Ballpoint Pen Set" />
+              <span class="p-badge">Bestseller</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Ballpoint</p>
+              <h5 class="p-name">Ballpoint Pen Set</h5>
+              <p class="p-desc">10 smooth ballpoint pens, assorted colors, great grip.</p>
+              <div class="p-price">
+                <span class="p-old">RS 180</span>
+                <span class="p-new">RS 130</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/pens/pen-1.avif"
+                  data-badge="Bestseller" data-tag="Ballpoint"
+                  data-name="Ballpoint Pen Set"
+                  data-desc="10 smooth ballpoint pens, assorted colors, great grip."
+                  data-old="RS 180" data-newprice="RS 130">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/pens/pen-1.avif"
+                  data-name="Ballpoint Pen Set"
+                  data-desc="10 smooth ballpoint pens, assorted colors, great grip."
+                  data-old="RS 180" data-newprice="RS 130">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/pens/pen-2.avif" alt="Fine Liner Pack" />
+              <span class="p-badge">New</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Fine Liner</p>
+              <h5 class="p-name">Fine Liner Pack</h5>
+              <p class="p-desc">12 fine liner pens, 0.4mm tip, perfect for detailing.</p>
+              <div class="p-price">
+                <span class="p-old">RS 250</span>
+                <span class="p-new">RS 190</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/pens/pen-2.avif"
+                  data-badge="New" data-tag="Fine Liner"
+                  data-name="Fine Liner Pack"
+                  data-desc="12 fine liner pens, 0.4mm tip, perfect for detailing."
+                  data-old="RS 250" data-newprice="RS 190">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/pens/pen-2.avif"
+                  data-name="Fine Liner Pack"
+                  data-desc="12 fine liner pens, 0.4mm tip, perfect for detailing."
+                  data-old="RS 250" data-newprice="RS 190">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/pens/pen-3.avif" alt="Gel Pen Set x10" />
+              <span class="p-badge">Popular</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Gel</p>
+              <h5 class="p-name">Gel Pen Set x10</h5>
+              <p class="p-desc">Set of 10 gel pens, quick dry ink, smooth and vibrant.</p>
+              <div class="p-price">
+                <span class="p-old">RS 200</span>
+                <span class="p-new">RS 150</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/pens/pen-3.avif"
+                  data-badge="Popular" data-tag="Gel"
+                  data-name="Gel Pen Set x10"
+                  data-desc="Set of 10 gel pens, quick dry ink, smooth and vibrant."
+                  data-old="RS 200" data-newprice="RS 150">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/pens/pen-3.avif"
+                  data-name="Gel Pen Set x10"
+                  data-desc="Set of 10 gel pens, quick dry ink, smooth and vibrant."
+                  data-old="RS 200" data-newprice="RS 150">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/pens/pen-4.avif" alt="Fountain Pen" />
+              <span class="p-badge">Premium</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Fountain</p>
+              <h5 class="p-name">Fountain Pen</h5>
+              <p class="p-desc">Premium fountain pen with ink cartridges, gold nib.</p>
+              <div class="p-price">
+                <span class="p-old">RS 800</span>
+                <span class="p-new">RS 650</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/pens/pen-4.avif"
+                  data-badge="Premium" data-tag="Fountain"
+                  data-name="Fountain Pen"
+                  data-desc="Premium fountain pen with ink cartridges, gold nib."
+                  data-old="RS 800" data-newprice="RS 650">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/pens/pen-4.avif"
+                  data-name="Fountain Pen"
+                  data-desc="Premium fountain pen with ink cartridges, gold nib."
+                  data-old="RS 800" data-newprice="RS 650">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/pens/pen-5.avif" alt="Highlighter Set x6" />
+              <span class="p-badge">Pastel</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Highlighter</p>
+              <h5 class="p-name">Highlighter Set x6</h5>
+              <p class="p-desc">6 pastel highlighters, chisel tip, soft colors.</p>
+              <div class="p-price">
+                <span class="p-old">RS 160</span>
+                <span class="p-new">RS 120</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/pens/pen-5.avif"
+                  data-badge="Pastel" data-tag="Highlighter"
+                  data-name="Highlighter Set x6"
+                  data-desc="6 pastel highlighters, chisel tip, soft colors."
+                  data-old="RS 160" data-newprice="RS 120">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/pens/pen-5.avif"
+                  data-name="Highlighter Set x6"
+                  data-desc="6 pastel highlighters, chisel tip, soft colors."
+                  data-old="RS 160" data-newprice="RS 120">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/pens/pen-6.avif" alt="Marker Set x12" />
+              <span class="p-badge">Vibrant</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Marker</p>
+              <h5 class="p-name">Marker Set x12</h5>
+              <p class="p-desc">Set of 12 vibrant permanent markers, waterproof ink.</p>
+              <div class="p-price">
+                <span class="p-old">RS 300</span>
+                <span class="p-new">RS 240</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/pens/pen-6.avif"
+                  data-badge="Vibrant" data-tag="Marker"
+                  data-name="Marker Set x12"
+                  data-desc="Set of 12 vibrant permanent markers, waterproof ink."
+                  data-old="RS 300" data-newprice="RS 240">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/pens/pen-6.avif"
+                  data-name="Marker Set x12"
+                  data-desc="Set of 12 vibrant permanent markers, waterproof ink."
+                  data-old="RS 300" data-newprice="RS 240">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/pens/pen-7.avif" alt="Calligraphy Pen Set" />
+              <span class="p-badge">Artist</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Calligraphy</p>
+              <h5 class="p-name">Calligraphy Pen Set</h5>
+              <p class="p-desc">Calligraphy set with 6 nibs and ink bottle.</p>
+              <div class="p-price">
+                <span class="p-old">RS 450</span>
+                <span class="p-new">RS 370</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/pens/pen-7.avif"
+                  data-badge="Artist" data-tag="Calligraphy"
+                  data-name="Calligraphy Pen Set"
+                  data-desc="Calligraphy set with 6 nibs and ink bottle."
+                  data-old="RS 450" data-newprice="RS 370">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/pens/pen-7.avif"
+                  data-name="Calligraphy Pen Set"
+                  data-desc="Calligraphy set with 6 nibs and ink bottle."
+                  data-old="RS 450" data-newprice="RS 370">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/pens/pen-8.avif" alt="Whiteboard Markers" />
+              <span class="p-badge">Whiteboard</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Dry Erase</p>
+              <h5 class="p-name">Whiteboard Markers</h5>
+              <p class="p-desc">4 dry erase whiteboard markers, assorted colors.</p>
+              <div class="p-price">
+                <span class="p-old">RS 140</span>
+                <span class="p-new">RS 100</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/pens/pen-8.avif"
+                  data-badge="Whiteboard" data-tag="Dry Erase"
+                  data-name="Whiteboard Markers"
+                  data-desc="4 dry erase whiteboard markers, assorted colors."
+                  data-old="RS 140" data-newprice="RS 100">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/pens/pen-8.avif"
+                  data-name="Whiteboard Markers"
+                  data-desc="4 dry erase whiteboard markers, assorted colors."
+                  data-old="RS 140" data-newprice="RS 100">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="row-section" style="margin-bottom:60px;">
+    <div class="container">
+
+      <div class="row-head">
+        <div class="row-head-left">
+          <div class="row-label">🗂️ Office Essentials</div>
+          <h2 class="row-title">Stay <span>Organised</span></h2>
+        </div>
+        <a href="office.html" class="view-all">View All <span>→</span></a>
+      </div>
+
+      <div class="slider-wrap">
+        <button class="sl-btn sl-left" onclick="slide('row3',-1)">&#8592;</button>
+        <button class="sl-btn sl-right" onclick="slide('row3',1)">&#8594;</button>
+        <div class="product-slider" id="row3">
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/office essentials/Sticky Notes Pack.avif" alt="Sticky Notes Pack" />
+              <span class="p-badge">Pack of 5</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Sticky Notes</p>
+              <h5 class="p-name">Sticky Notes Pack</h5>
+              <p class="p-desc">Pack of 5 sticky note pads, 100 sheets each, assorted colors.</p>
+              <div class="p-price">
+                <span class="p-old">RS 200</span>
+                <span class="p-new">RS 150</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/office essentials/Sticky Notes Pack.avif"
+                  data-badge="Pack of 5" data-tag="Sticky Notes"
+                  data-name="Sticky Notes Pack"
+                  data-desc="Pack of 5 sticky note pads, 100 sheets each, assorted colors."
+                  data-old="RS 200" data-newprice="RS 150">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/office essentials/Sticky Notes Pack.avif"
+                  data-name="Sticky Notes Pack"
+                  data-desc="Pack of 5 sticky note pads, 100 sheets each, assorted colors."
+                  data-old="RS 200" data-newprice="RS 150">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/office essentials/Stapler Set.avif" alt="Stapler Set" />
+              <span class="p-badge">Smooth</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Stapler</p>
+              <h5 class="p-name">Stapler Set</h5>
+              <p class="p-desc">Full size stapler with 1000 staples, smooth and reliable.</p>
+              <div class="p-price">
+                <span class="p-old">RS 300</span>
+                <span class="p-new">RS 230</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/office essentials/Stapler Set.avif"
+                  data-badge="Smooth" data-tag="Stapler"
+                  data-name="Stapler Set"
+                  data-desc="Full size stapler with 1000 staples, smooth and reliable."
+                  data-old="RS 300" data-newprice="RS 230">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/office essentials/Stapler Set.avif"
+                  data-name="Stapler Set"
+                  data-desc="Full size stapler with 1000 staples, smooth and reliable."
+                  data-old="RS 300" data-newprice="RS 230">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/office essentials/Scissors.avif" alt="Scissors" />
+              <span class="p-badge">Sharp</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Scissors</p>
+              <h5 class="p-name">Scissors</h5>
+              <p class="p-desc">Sharp stainless steel scissors, comfortable grip handles.</p>
+              <div class="p-price">
+                <span class="p-old">RS 150</span>
+                <span class="p-new">RS 110</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/office essentials/Scissors.avif"
+                  data-badge="Sharp" data-tag="Scissors"
+                  data-name="Scissors"
+                  data-desc="Sharp stainless steel scissors, comfortable grip handles."
+                  data-old="RS 150" data-newprice="RS 110">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/office essentials/Scissors.avif"
+                  data-name="Scissors"
+                  data-desc="Sharp stainless steel scissors, comfortable grip handles."
+                  data-old="RS 150" data-newprice="RS 110">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/office essentials/File Folder Pack.avif" alt="File Folder Pack" />
+              <span class="p-badge">Pack of 10</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">File Folder</p>
+              <h5 class="p-name">File Folder Pack</h5>
+              <p class="p-desc">Pack of 10 clear plastic file folders, A4 size.</p>
+              <div class="p-price">
+                <span class="p-old">RS 250</span>
+                <span class="p-new">RS 190</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/office essentials/File Folder Pack.avif"
+                  data-badge="Pack of 10" data-tag="File Folder"
+                  data-name="File Folder Pack"
+                  data-desc="Pack of 10 clear plastic file folders, A4 size."
+                  data-old="RS 250" data-newprice="RS 190">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/office essentials/File Folder Pack.avif"
+                  data-name="File Folder Pack"
+                  data-desc="Pack of 10 clear plastic file folders, A4 size."
+                  data-old="RS 250" data-newprice="RS 190">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/office essentials/Tape Dispenser.avif" alt="Tape Dispenser" />
+              <span class="p-badge">Heavy Duty</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Tape</p>
+              <h5 class="p-name">Tape Dispenser</h5>
+              <p class="p-desc">Heavy duty tape dispenser with 2 rolls of tape included.</p>
+              <div class="p-price">
+                <span class="p-old">RS 180</span>
+                <span class="p-new">RS 140</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/office essentials/Tape Dispenser.avif"
+                  data-badge="Heavy Duty" data-tag="Tape"
+                  data-name="Tape Dispenser"
+                  data-desc="Heavy duty tape dispenser with 2 rolls of tape included."
+                  data-old="RS 180" data-newprice="RS 140">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/office essentials/Tape Dispenser.avif"
+                  data-name="Tape Dispenser"
+                  data-desc="Heavy duty tape dispenser with 2 rolls of tape included."
+                  data-old="RS 180" data-newprice="RS 140">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/office essentials/Paper Clips Box.avif" alt="Paper Clips Box" />
+              <span class="p-badge">Rustproof</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Paper Clips</p>
+              <h5 class="p-name">Paper Clips Box</h5>
+              <p class="p-desc">Box of 100 paper clips, assorted sizes, rustproof.</p>
+              <div class="p-price">
+                <span class="p-old">RS 100</span>
+                <span class="p-new">RS 75</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/office essentials/Paper Clips Box.avif"
+                  data-badge="Rustproof" data-tag="Paper Clips"
+                  data-name="Paper Clips Box"
+                  data-desc="Box of 100 paper clips, assorted sizes, rustproof."
+                  data-old="RS 100" data-newprice="RS 75">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/office essentials/Paper Clips Box.avif"
+                  data-name="Paper Clips Box"
+                  data-desc="Box of 100 paper clips, assorted sizes, rustproof."
+                  data-old="RS 100" data-newprice="RS 75">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/office essentials/Desk Organizer.avif" alt="Desk Organizer" />
+              <span class="p-badge">5 Slots</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Organizer</p>
+              <h5 class="p-name">Desk Organizer</h5>
+              <p class="p-desc">5-slot desk organizer, holds pens, files, and more.</p>
+              <div class="p-price">
+                <span class="p-old">RS 400</span>
+                <span class="p-new">RS 320</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/office essentials/Desk Organizer.avif"
+                  data-badge="5 Slots" data-tag="Organizer"
+                  data-name="Desk Organizer"
+                  data-desc="5-slot desk organizer, holds pens, files, and more."
+                  data-old="RS 400" data-newprice="RS 320">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/office essentials/Desk Organizer.avif"
+                  data-name="Desk Organizer"
+                  data-desc="5-slot desk organizer, holds pens, files, and more."
+                  data-old="RS 400" data-newprice="RS 320">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-img-wrap">
+              <img src="./assests/office essentials/Rubber Stamp Set.avif" alt="Rubber Stamp Set" />
+              <span class="p-badge">Set of 5</span>
+            </div>
+            <div class="p-body">
+              <p class="p-tag">Rubber Stamp</p>
+              <h5 class="p-name">Rubber Stamp Set</h5>
+              <p class="p-desc">Set of 5 rubber stamps with ink pad, great for office.</p>
+              <div class="p-price">
+                <span class="p-old">RS 350</span>
+                <span class="p-new">RS 280</span>
+              </div>
+              <div class="p-btn-wrap">
+                <button class="p-btn"
+                  data-bs-toggle="modal" data-bs-target="#cartModal"
+                  data-img="./assests/office essentials/Rubber Stamp Set.avif"
+                  data-badge="Set of 5" data-tag="Rubber Stamp"
+                  data-name="Rubber Stamp Set"
+                  data-desc="Set of 5 rubber stamps with ink pad, great for office."
+                  data-old="RS 350" data-newprice="RS 280">
+                  Add to Cart
+                </button>
+                <button class="p-download-btn" title="Download"
+                  onclick="downloadCard(this)"
+                  data-img="./assests/office essentials/Rubber Stamp Set.avif"
+                  data-name="Rubber Stamp Set"
+                  data-desc="Set of 5 rubber stamps with ink pad, great for office."
+                  data-old="RS 350" data-newprice="RS 280">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg>
+PDF
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- MODAL                                       -->
+ 
+  <div class="modal fade" id="cartModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" style="max-width:900px;">
+      <div class="modal-content" style="border:none;border-radius:16px;overflow:hidden;font-family:'Poppins',sans-serif;">
+        <div style="display:flex;">
+
+          <!-- Image side -->
+          <div style="width:42%;position:relative;overflow:hidden;background:#f5f0ef;flex-shrink:0;">
+            <span id="modal-badge" style="position:absolute;top:14px;left:14px;background:#c92718;color:#fff;font-size:0.68rem;font-weight:700;padding:4px 12px;border-radius:20px;z-index:2;"></span>
+            <img id="modal-img" src="" alt="" style="width:100%;height:100%;min-height:380px;object-fit:cover;display:block;transition:transform 0.3s;" />
+          </div>
+
+          <!-- Info side -->
+          <div style="flex:1;padding:30px 26px;display:flex;flex-direction:column;justify-content:space-between;position:relative;">
+
+            <button data-bs-dismiss="modal" style="position:absolute;top:12px;right:12px;background:#f5f5f5;border:none;border-radius:50%;width:32px;height:32px;font-size:1rem;color:#555;cursor:pointer;">✕</button>
+
+            <div>
+              <p id="modal-tag" style="font-size:0.7rem;font-weight:700;color:#c92718;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px;"></p>
+              <h4 id="modal-name" style="font-size:1.25rem;font-weight:700;color:#1a1a1a;margin-bottom:10px;"></h4>
+              <p id="modal-desc" style="font-size:0.87rem;color:#999;line-height:1.65;"></p>
+            </div>
+
+            <div>
+              <hr style="border-color:#f0e0e0;margin:18px 0;" />
+              <span id="modal-old" style="font-size:0.82rem;color:#ccc;text-decoration:line-through;display:block;"></span>
+              <span id="modal-new" style="font-size:1.5rem;font-weight:700;color:#c92718;"></span>
+
+              <div style="display:flex;align-items:center;gap:12px;margin-top:20px;flex-wrap:wrap;">
+                <div style="display:flex;align-items:center;border:1.5px solid #eee;border-radius:8px;overflow:hidden;">
+                  <button id="qty-minus" style="width:36px;height:38px;background:#f7f7f7;border:none;font-size:1.1rem;font-weight:700;color:#333;cursor:pointer;">−</button>
+                  <span id="qty-value" style="width:38px;text-align:center;font-size:0.95rem;font-weight:700;">1</span>
+                  <button id="qty-plus" style="width:36px;height:38px;background:#f7f7f7;border:none;font-size:1.1rem;font-weight:700;color:#333;cursor:pointer;">+</button>
+                </div>
+                <button id="modal-add-btn" style="flex:1;background:#c92718;color:#fff;border:2px solid #c92718;border-radius:8px;font-family:'Poppins',sans-serif;font-size:0.88rem;font-weight:600;padding:10px 20px;cursor:pointer;transition:all 0.2s;">Add to Cart</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
-</div>
+
 
 
  <!-- Review-section -->
@@ -788,20 +1385,20 @@
         <h5> Links</h5>
         <ul>
           <li><a href="#">Home</a></li>
-          <li><a href="#">About</a></li>
-          <li><a href="#">Products</a></li>
-          <li><a href="#">Contact</a></li>
+          <li><a href="about.HTML">About</a></li>
+          <li><a href="PENS.HTML">Products</a></li>
+          <li><a href="CONTACT.HTML">Contact</a></li>
         </ul>
       </div>
 
       <div class="col-6 col-sm-6 col-lg-3">
         <h5>Categories</h5>
         <ul>
-          <li><a href="#">>Dollar's Notebook</a></li>
-          <li><a href="#">Pens & Markers</a></li>
-          <li><a href="#">Art Supplies</a></li>
-          <li><a href="#">Glue Sticks</a></li>
-          <li><a href="#">Leather Bags</a></li>
+          <li><a href="DOLLAR.HTML"> Notebook</a></li>
+          <li><a href="PENS.HTML">Pens & Markers</a></li>
+          <li><a href="art-supplies.html">Art Supplies</a></li>
+          <li><a href="office.html">Office Essentials</a></li>
+          <li><a href="gift-sets.html">Gift Set</a></li>
         </ul>
       </div>
 
