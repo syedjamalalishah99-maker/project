@@ -1,0 +1,114 @@
+[
+
+     {
+          "p_image": "assests/book-1.avif",
+          "title" : "NOTEBOOK",
+          "price" : "450",
+          "discription" : "200 pages, smooth writing paper. Perfect for school and office"
+
+
+       
+    },
+{
+    
+          "p_image": "assests/book-2.avif",
+          "title" : "NOTEBOOK",
+          "price" : "250",
+          "discription" : "200 pages, smooth writing paper. Perfect for school and office"
+
+},
+
+     {
+        
+
+          "p_image": "assests/book-3.avif",
+          "title" : "NOTEBOOK",
+          "price" : "150",
+          "discription" : "200 pages, smooth writing paper. Perfect for school and office"
+
+
+    },
+
+
+     {
+       
+
+          "p_image": "assests/book-4.avif",
+          "title" : "NOTEBOOK",
+          "price" : "500",
+          "discription" : "200 pages, smooth writing paper. Perfect for school and office"
+
+     },
+
+     {
+
+
+          "p_image": "assests/book-5.avif",
+          "title" : "NOTEBOOK",
+          "price" : "500",
+          "discription" : "200 pages, smooth writing paper. Perfect for school and office"
+
+
+     },
+     
+       
+    
+
+
+    {
+        
+
+          "p_image": "assests/book-6.avif",
+          "title" : "NOTEBOOK",
+          "price" : "300",
+          "discription" : "200 pages, smooth writing paper. Perfect for school and office"
+
+
+    },
+
+
+
+    {
+     
+          "p_image": "assests/book-7.avif",
+          "title" : "NOTEBOOK",
+          "price" : "450",
+          "discription" : "200 pages, smooth writing paper. Perfect for school and office"
+
+    },
+
+
+
+
+    {
+     
+          "p_image": "assests/book-8.avif",
+          "title" : "NOTEBOOK",
+          "price" : "350",
+          "discription" : "200 pages, smooth writing paper. Perfect for school and office"
+
+    },
+
+
+
+    {
+     
+          "p_image": "assests/graph-book.avif",
+          "title" : "NOTEBOOK",
+          "price" : "600",
+          "discription" : "200 pages, smooth writing paper. Perfect for school and office"
+
+    }
+
+
+
+
+
+]
+
+
+
+
+
+
+

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<style>
+    .container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+.row{
+display:flex;
+gap:20px;
+}
+
+.box{
+flex:1;
+}
+@media (max-width:768px){
+
+.nav-links{
+display:none;
+}
+
+.contact-box{
+flex-direction:column;
+}
+
+}
+img{
+max-width:100%;
+height:auto;
+}
+@media (max-width:768px){
+
+.nav-links{
+flex-direction:column;
+background:white;
+position:absolute;
+top:70px;
+left:0;
+width:100%;
+display:none;
+}
+
+}
+.contact-box{
+display:flex;
+gap:30px;
+}
+
+@media (max-width:768px){
+
+.contact-box{
+flex-direction:column;
+}
+
+}
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7fb;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: #0d47a1;
+}
+
+header h2 {
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* About Section */
+.about-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 50px;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.about-image img {
+    width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.about-content {
+    max-width: 500px;
+}
+
+.about-content h1 {
+    color: #0d47a1;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.about-content h3 {
+    margin-top: 20px;
+    color: #1565c0;
+}
+
+.about-content ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.about-content li {
+    margin-bottom: 8px;
+}
+
+/* Footer */
+.footer {
+
+    
+  background-color: #111;
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+.social-icons {
+  margin-bottom: 10px;
+}
+
+.social-icons a {
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 26px;
+  transition: 0.3s ease;
+}
+
+/* Instagram */
+.social-icons a.instagram {
+  color: #E1306C;
+}
+
+/* Facebook */
+.social-icons a.facebook {
+  color: #1877F2;
+}
+
+/* Twitter / X */
+.social-icons a.twitter {
+  color: #ffffff;
+}
+
+/* Hover Effect */
+.social-icons a:hover {
+  opacity: 0.7;
+}
+
+</style>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+    <meta charset="UTF-8">
+    <title>About Us - Universal Stationary</title>
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h2>Universal Stationary</h2>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="category.html">Category</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="about-section">
+
+    <div class="about-image">
+        <img src="./assests/shop1.jpeg" alt="Our Shop">
+    </div>
+
+    <div class="about-content">
+        <h1>About Universal Stationary</h1>
+        <p>
+            Universal Stationary is your trusted destination for high-quality
+            school and office supplies. We provide notebooks, pens, school bags,
+            art materials and much more at affordable prices.
+        </p>
+
+        <p>
+            Our shop is dedicated to serving students, teachers and professionals
+            with the best products and excellent customer service.
+        </p>
+
+        <h3>Why Choose Us?</h3>
+        <ul>
+            <li>Premium Quality Products</li>
+            <li>Affordable Prices</li>
+            <li>Friendly Customer Service</li>
+            <li>Trusted Local Shop</li>
+        </ul>
+    </div>
+
+</section>
+
+<footer>
+    <footer class="footer">
+  <div class="social-icons">
+    
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/yourusername" target="_blank" class="instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+
+    <!-- Facebook -->
+    <a href="https://www.facebook.com/yourusername" target="_blank" class="facebook">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <!-- Twitter / X -->
+    <a href="https://twitter.com/yourusername" target="_blank" class="twitter">
+      <i class="fab fa-x-twitter"></i>
+    </a>
+
+  </div>
+
+  <p>© 2026 Your Website Name. All Rights Reserved.</p>
+</footer>
+</footer>
+
+</body>
+</html>
+</body>
+</html>

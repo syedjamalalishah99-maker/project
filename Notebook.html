@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dropdown Navbar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <script src="./jquery-4.0.0.min.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+<style>
+  .container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+.row{
+display:flex;
+gap:20px;
+}
+
+.box{
+flex:1;
+}
+@media (max-width:768px){
+
+.nav-links{
+display:none;
+}
+
+.contact-box{
+flex-direction:column;
+}
+
+}
+img{
+max-width:100%;
+height:auto;
+}
+@media (max-width:768px){
+
+.nav-links{
+flex-direction:column;
+background:white;
+position:absolute;
+top:70px;
+left:0;
+width:100%;
+display:none;
+}
+
+}
+.contact-box{
+display:flex;
+gap:30px;
+}
+
+@media (max-width:768px){
+
+.contact-box{
+flex-direction:column;
+}
+
+}
+  .card-img-top{
+    height: 200px;
+    object-fit: cover;
+}
+
+
+.logo{
+  padding-left: 50px;
+}
+
+
+.footer {
+
+    
+  background-color: #111;
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+.social-icons {
+  margin-bottom: 10px;
+}
+
+.social-icons a {
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 26px;
+  transition: 0.3s ease;
+}
+
+
+
+
+
+
+</style>
+
+<body>
+
+  <head>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </head>
+
+     <!-- navbar -->
+<div style="position: relative;">
+
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+
+      <a class="navbar-brand" href="#">
+        <img src="./assests/logo2.jfif" alt="Universal Stationary" />
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto gap-1">
+
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="about.HTML">About</a>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Products</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="./Notebook.html">Notebook</a></li>
+              <li><a class="dropdown-item" href="PENS.HTML">Pens & Markers</a></li>
+              <li><a class="dropdown-item" href="art.html">Art Supplies</a></li>
+              <li><a class="dropdown-item" href="./office.html">Office Essentials</a></li>
+              <li><a class="dropdown-item" href="./gitft.html"> Gift Sets</a></li>
+            </ul>
+
+            <li class="nav-item dropdown">
+
+                <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Brands</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="./dollar.html">DOLLAR</a></li>
+              <li><a class="dropdown-item" href="./PAINO.HTML">PAINO</a></li>
+              <li><a class="dropdown-item" href="./DUX.HTML">DUX</a></li>
+              <li><a class="dropdown-item" href="./dom.html">DOM</a></li>
+            </ul>
+
+            
+             
+            </li>
+
+
+
+         
+
+          <li class="nav-item">
+            <a class="nav-link" href="CONTACT.HTML">Contact</a>
+          </li>
+
+        </ul>
+        <div class="d-flex align-items-center gap-2 mt-2 mt-lg-0">
+          <a href="login.html" class="btn-login">Login</a>
+          <a href="signup.html" class="btn-signup">Sign Up</a>
+<a href="#" class="btn-cart" id="cartBtn">🛒 Cart (0)</a>          </div>
+
+    </div>
+
+    </div>
+  </nav>
+
+
+  
+
+<!-- navbar end -->
+<div>
+<H1 style="text-align: center; font-size: 90px; background-image: url(./assests/pexels-cottonbro-4722583.jpg); object-fit: cover; background-position: center; height: 200px; align-items: center; color: white; font-style: oblique;">NOTE-BOOKS<br>
+<p style="font-size: 25px; color: white; font-style: inherit;">200 Pages,smoooth writing paper, prefect for school and office work</p>
+</H1>
+
+</div>
+
+
+  <div class="container" id="card">
+    <div class="row" id="myrow">
+       
+      
+        </div>
+    </div>
+ </div>
+ <script>
+    let html = "";
+
+    fetch('data.json')
+    .then(response => response.json())
+    .then(json =>{
+        for(let  value of json){
+            html +=   `<div class="col-4  mb-3">
+        <div class="card" style="width: 18rem; ">
+  <img src="${value.p_image}" class="card-img-top" alt="..."heigth= "200">
+   <div class="card-body">
+    <h5 class="card-title">${value.title}</h5>
+    <p class="card-text">${value.price}</p>
+    <p class="card-text">${value.discription}</p>
+    <a href="somewhere.html" class="btn btn-primary">Go somewhere</a>
+  </div>
+
+</div>
+</div>`
+
+
+        }
+
+        document.getElementById('myrow').innerHTML= html;
+
+
+    })
+
+   
+</script>
+
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+</body>
+</html>

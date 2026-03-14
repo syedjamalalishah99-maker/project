@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact</title>
+<!-- 
+<link rel="stylesheet" href="style.css"> -->
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+<style>
+    .container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+.row{
+display:flex;
+gap:20px;
+}
+
+.box{
+flex:1;
+}
+@media (max-width:768px){
+
+.nav-links{
+display:none;
+}
+
+.contact-box{
+flex-direction:column;
+}
+
+}
+img{
+max-width:100%;
+height:auto;
+}
+@media (max-width:768px){
+
+.nav-links{
+flex-direction:column;
+background:white;
+position:absolute;
+top:70px;
+left:0;
+width:100%;
+display:none;
+}
+
+}
+.contact-box{
+display:flex;
+gap:30px;
+}
+
+@media (max-width:768px){
+
+.contact-box{
+flex-direction:column;
+}
+
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+/* NAVBAR */
+
+/* .navbar{
+position:fixed;
+top:0;
+width:100%;
+background:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px; */
+/* box-shadow:0 2px 10px #000; */
+/* z-index:1000;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:#444;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+}
+
+.nav-links li{
+margin-left:25px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#444;
+font-weight:500;
+}
+
+.nav-links a:hover{
+color:#0d6efd;
+} */
+
+
+/* CONTACT SECTION */
+
+.contact-section{
+margin-top:100px;
+display:flex;
+justify-content:center;
+padding:40px;
+background:#f7f7f7;
+min-height:80vh;
+}
+
+.contact-box{
+background:orangered;
+display:flex;
+width:900px;
+border-radius:10px;
+box-shadow:0 5px 25px #000;
+padding:40px;
+gap:40px;
+}
+
+
+/* LEFT SIDE */
+
+.contact-left{
+width:40%;
+}
+
+.contact-left h2{
+margin-bottom:10px;
+}
+
+.contact-left p{
+margin-bottom:15px;
+color:#000;
+}
+
+
+/* RIGHT SIDE FORM */
+
+.contact-right{
+width:60%;
+}
+
+.contact-right form{
+display:flex;
+flex-direction:column;
+}
+
+.contact-right label{
+margin-top:10px;
+font-size:14px;
+}
+
+.contact-right input,
+.contact-right textarea{
+
+padding:10px;
+margin-top:5px;
+border:none;
+border-bottom:1px solid #ccc;
+outline:none;
+}
+
+.contact-right textarea{
+height:100px;
+resize:none;
+}
+
+.contact-right button{
+margin-top:20px;
+padding:12px;
+background:#000;
+border:none;
+color:#0ef;
+font-size:16px;
+cursor:pointer;
+border-radius:5px;
+}
+
+.contact-right button:hover{
+background:#000;
+}
+
+
+/* FOOTER */
+
+.footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.social{
+margin-top:10px;
+}
+
+.social a{
+color:#fff;
+margin:0 10px;
+font-size:20px;
+transition:0.3s;
+}
+
+.social a:hover{
+color:#0ef;
+}
+</style>
+
+<body>
+
+<!-- NAVBAR -->
+
+<!-- <nav class="navbar">
+
+<div class="logo">Universal Stationary</div>
+
+<ul class="nav-links">
+
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Products</a></li>
+<li><a href="#">Brands</a></li>
+<li><a href="#">Contact</a></li>
+
+</ul>
+
+</nav> -->
+
+
+<!-- CONTACT SECTION -->
+
+<section class="contact-section">
+
+<div class="contact-box">
+
+<div class="contact-left">
+
+<h2>Contact Us</h2>
+
+<p>
+Have questions? We'd love to hear from you.
+Fill out the form and we'll get back to you soon.
+</p>
+
+<p><strong>Email:</strong> abc@universalstationary.com</p>
+
+<p><strong>Phone:</strong> +92 3012 552497</p>
+
+<p><strong>Address:</strong> Karachi, Pakistan</p>
+
+</div>
+
+
+<div class="contact-right">
+
+<form>
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter your full name">
+
+<label>Email Address</label>
+<input type="email" placeholder="Enter your email">
+
+<label>Phone Number</label>
+<input type="text" placeholder="Enter phone number">
+
+<label>Message</label>
+<textarea placeholder="Enter your message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<p>© 2026 Universal Stationary</p>
+
+<div class="social">
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-facebook"></i></a>
+
+<a href="#"><i class="fab fa-twitter"></i></a>
+
+</div>
+
+</footer>
+
+</body>
+</html>

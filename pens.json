@@ -1,0 +1,61 @@
+[
+    {
+        "p_image" :"assests/pens/pen-7.avif",
+        "title" : "INK-PEN",
+        "price" : "200",
+        "discription": ""
+         
+    },
+    
+    {
+        "p_image" :"assests/pens/pen-2.avif",
+        "title" : "DOLLAR INK-PEN",
+        "price" : "100",
+        "discription": ""
+         
+    },
+
+
+
+
+    {
+        "p_image" :"assests/pens/pen-3.avif",
+        "title" : "BALL-PEN",
+        "price" : "70",
+        "discription": ""
+         
+    },
+
+
+
+    {
+        "p_image" :"assests/pens/pen-4.avif",
+        "title" : "GEL-PEN",
+        "price" : "70",
+        "discription": ""
+         
+    },
+
+
+
+
+    {
+        "p_image" :"assests/pens/pen-5.avif",
+        "title" : "DOLLAR MARKERS",
+        "price" : "120",
+        "discription": ""
+         
+    },
+
+
+
+    {
+        "p_image" :"assests/pens/pen-6.avif",
+        "title" : "POINTERS",
+        "price" : "50",
+        "discription": ""
+         
+    }
+
+
+]
