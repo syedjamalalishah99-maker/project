@@ -1,0 +1,60 @@
+[
+    {
+        "d_image" : "assests/dux.1.jpeg",
+        "title" : "dux",
+        "price"  : "500"
+
+    },
+
+
+    {
+        "d_image" : "assests/dux.2.jpeg",
+        "title" : "dux",
+        "price"  : "500"
+
+    },
+
+
+
+
+
+    {
+        "d_image" : "assests/dux.3.jpeg",
+        "title" : "dux",
+        "price"  : "500"
+
+    },
+
+
+
+
+
+    {
+        "d_image" : "assests/dux.4.jpeg",
+        "title" : "dux",
+        "price"  : "500"
+
+    },
+
+
+
+
+    {
+        "d_image" : "assests/dux.5.jpeg",
+        "title" : "dux",
+        "price"  : "500"
+
+    },
+
+
+
+
+    {
+        "d_image" : "assests/dux.6.jpeg",
+        "title" : "dux",
+        "price"  : "500"
+
+    }
+
+
+]

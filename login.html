@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login – Universal Stationary</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="footer.css">
+
+  <style>
+
+    /* ── General ──────────────────────────── */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f7f7f7;
+    }
+
+
+    /* ── Navbar ───────────────────────────── */
+    .navbar {
+      background: #fff;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      padding: 10px 0;
+    }
+
+    .navbar-brand img {
+      height: 96px;      width: 250px;
+  object-fit: cover;
+      border-radius: 8px;
+      padding: 3px 8px;
+    }
+
+    .navbar-nav .nav-link {
+      color: #333 !important;
+      font-size: 0.9rem;
+      font-weight: 500;
+      padding: 6px 14px !important;
+      border-radius: 6px;
+      transition: all 0.2s;
+    }
+
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+      color: #c92718 !important;
+      background: rgba(201, 39, 24, 0.07);
+    }
+
+    .dropdown-menu {
+      border: none;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+      border-radius: 8px;
+      padding: 8px;
+    }
+
+    .dropdown-item {
+      font-size: 0.87rem;
+      color: #444;
+      border-radius: 6px;
+      padding: 7px 14px;
+      transition: all 0.2s;
+    }
+
+    .dropdown-item:hover {
+      color: #f7f7f7 !important;
+  background-color:#c92718 !important;
+    }
+
+    .navbar-toggler {
+      border: 1.5px solid #c92718 !important;
+    }
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23c92718' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+
+    /* navbar buttons */
+    .btn-login {
+      color: #c92718 !important;
+      font-size: 0.88rem;
+      font-weight: 500;
+      text-decoration: none;
+      padding: 7px 16px;
+      border-radius: 6px;
+      border: 1.5px solid #c92718;
+      transition: all 0.2s;
+    }
+
+    .btn-login:hover {
+      background: #c92718;
+      color: #fff !important;
+    }
+
+    .btn-signup {
+      background: #c92718;
+      color: #fff !important;
+      font-size: 0.88rem;
+      font-weight: 500;
+      text-decoration: none;
+      padding: 7px 16px;
+      border-radius: 6px;
+      border: 1.5px solid #c92718;
+      transition: all 0.2s;
+    }
+
+    .btn-signup:hover {
+      background: #a51f13;
+      border-color: #a51f13;
+    }
+
+    .btn-cart {
+      background: #c92718;
+      color: #fff !important;
+      font-size: 0.85rem;
+      text-decoration: none;
+      padding: 7px 18px;
+      border-radius: 6px;
+      border: none;
+      transition: background 0.2s;
+    }
+
+    .btn-cart:hover {
+      background: #a51f13;
+    }
+
+
+    /* ── Login Card ───────────────────────── */
+    .login-section {
+      padding: 60px 0;
+      min-height: calc(100vh - 160px);
+      display: flex;
+      align-items: center;
+    }
+
+    .login-card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 38px 34px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    .login-card .logo-top {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .login-card .logo-top img {
+       height: 105px;
+      width: 150px;
+  object-fit: cover;
+      border-radius: 8px;
+      padding: 3px 8px;
+    }
+
+    .login-card h4 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #222;
+      text-align: center;
+      margin-bottom: 4px;
+    }
+
+    .login-card .sub {
+      font-size: 0.82rem;
+      color: #999;
+      text-align: center;
+      margin-bottom: 26px;
+    }
+
+    .login-card label {
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: #444;
+      margin-bottom: 5px;
+      display: block;
+    }
+
+    .login-card input {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid #e0e0e0;
+      border-radius: 7px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.85rem;
+      color: #333;
+      background: #fafafa;
+      outline: none;
+      margin-bottom: 16px;
+      transition: border-color 0.2s;
+    }
+
+    .login-card input:focus {
+      border-color: #c92718;
+      background: #fff;
+    }
+
+    .forgot {
+      font-size: 0.8rem;
+      color: #c92718;
+      text-decoration: none;
+      float: right;
+      margin-top: -12px;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .forgot:hover {
+      text-decoration: underline;
+    }
+
+    .login-card button {
+      width: 100%;
+      padding: 12px;
+      background: #c92718;
+      color: #fff;
+      border: none;
+      border-radius: 7px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      font-family: 'Poppins', sans-serif;
+      cursor: pointer;
+      margin-top: 4px;
+      transition: background 0.2s;
+    }
+
+    .login-card button:hover {
+      background: #a51f13;
+    }
+
+    .divider {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #bbb;
+      margin: 18px 0;
+      position: relative;
+    }
+
+    .divider::before,
+    .divider::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      width: 42%;
+      height: 1px;
+      background: #e8e8e8;
+    }
+
+    .divider::before { left: 0; }
+    .divider::after  { right: 0; }
+
+    .signup-link {
+      text-align: center;
+      font-size: 0.83rem;
+      color: #888;
+      margin-top: 16px;
+    }
+
+    .signup-link a {
+      color: #c92718;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .signup-link a:hover {
+      text-decoration: underline;
+    }
+
+
+    /* ── Footer ───────────────────────────── */
+    footer {
+      background: #1a1a1a;
+      color: #ccc;
+      padding-top: 50px;
+    }
+
+    .footer-container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: space-between;
+    }
+
+    .footer-logo img {
+      height: 115px;
+      width: 250px;
+  object-fit: cover;
+      border-radius: 8px;
+      padding: 3px 8px;
+    }
+
+    .footer-logo p {
+      margin-top: 12px;
+      font-size: 0.84rem;
+      color: #888;
+      line-height: 1.7;
+      max-width: 230px;
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .footer-socials a {
+      width: 36px;
+      height: 36px;
+      border-radius: 6px;
+      background: #2a2a2a;
+      color: #aaa;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .footer-socials a:hover {
+      background: #c92718;
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    .footer-socials svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .footer-links h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 14px;
+      border-left: 3px solid #c92718;
+      padding-left: 10px;
+    }
+
+    .footer-links ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-links ul li {
+      margin-bottom: 9px;
+    }
+
+    .footer-links ul li a {
+      text-decoration: none;
+      color: #888;
+      font-size: 0.86rem;
+      transition: color 0.2s;
+    }
+
+    .footer-links ul li a:hover {
+      color: #c92718;
+    }
+
+    .footer-newsletter h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 10px;
+      border-left: 3px solid #c92718;
+      padding-left: 10px;
+    }
+
+    .footer-newsletter p {
+      font-size: 0.82rem;
+      color: #888;
+      margin-bottom: 12px;
+    }
+
+    .footer-newsletter input {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 6px;
+      border: 1px solid #333;
+      background: #222;
+      color: #ddd;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.82rem;
+      outline: none;
+      margin-bottom: 8px;
+    }
+
+    .footer-newsletter input:focus {
+      border-color: #c92718;
+    }
+
+    .footer-newsletter button {
+      width: 100%;
+      padding: 10px;
+      background: #c92718;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      font-family: 'Poppins', sans-serif;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .footer-newsletter button:hover {
+      background: #a51f13;
+    }
+
+    .footer-bottom {
+      margin-top: 40px;
+      border-top: 1px solid #2a2a2a;
+      padding: 15px 0;
+      text-align: center;
+      font-size: 0.8rem;
+      color: #555;
+    }
+
+    .footer-bottom span {
+      color: #c92718;
+    }
+
+
+    /* ── Responsive ───────────────────────── */
+    @media (max-width: 768px) {
+      .footer-container {
+        flex-direction: column;
+        gap: 28px;
+      }
+
+      .login-card {
+        padding: 28px 20px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+
+  <!-- ── NAVBAR ─────────────────────────────────── -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+
+      <!-- Logo -->
+      <a class="navbar-brand" href="index.html">
+        <img src="./assests/new-logo.png" alt="Universal Stationary" />
+      </a>
+
+      <!-- Mobile toggle button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav links -->
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+          <!-- Products dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Products</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="DOLLAR.HTML">Notebooks & Journals</a></li>
+              <li><a class="dropdown-item" href="PENS.HTML">Pens & Markers</a></li>
+              <li><a class="dropdown-item" href="art-supplies.html">Art Supplies</a></li>
+              <li><a class="dropdown-item" href="office.html">Office Essentials</a></li>
+              <li><a class="dropdown-item" href="gift-sets.html">Gift Sets</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+
+        <!-- Buttons on the right -->
+        <div class="d-flex align-items-center gap-2 mt-2 mt-lg-0">
+          <a href="login.html" class="btn-login">Login</a>
+          <a href="signup.html" class="btn-signup">Sign Up</a>
+          <a href="#" class="btn-cart" id="cartBtn">🛒 Cart (0)</a>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+
+  <!-- ── LOGIN FORM ─────────────────────────────── -->
+  <section class="login-section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-sm-9 col-md-7 col-lg-5">
+
+          <div class="login-card">
+
+            <!-- Logo at top -->
+            <div class="logo-top">
+              <img src="./assests/new-logo.png" alt="Universal Stationary" />
+            </div>
+
+            <h4>Welcome Back!</h4>
+            <p class="sub">Login to your account to continue</p>
+
+            <!-- Email -->
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="e.g. ahmed@gmail.com" />
+
+            <!-- Password -->
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter your password" />
+            <a href="#" class="forgot">Forgot password?</a>
+
+            <!-- Submit -->
+            <button onclick="loginUser()">Login</button>
+
+            <div class="divider">or</div>
+
+            <p class="signup-link">Don't have an account? <a href="signup.html">Sign Up</a></p>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ── FOOTER ─────────────────────────────────── -->
+  <footer>
+    <div class="footer-container">
+
+      <!-- Logo & description -->
+      <div class="footer-logo">
+        <img src="./assests/logo.png" alt="Universal Stationary" />
+        <p>Your go-to shop for quality stationery and art supplies. We've got everything you need!</p>
+        <div class="footer-socials">
+          <a href="#">
+            <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#">
+            <svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round">
+              <rect x="2" y="2" width="20" height="20" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="#">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.136.561 4.14 1.535 5.877L.057 23.993l6.305-1.654A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.793 9.793 0 0 1-5.001-1.371l-.359-.213-3.722.976.994-3.628-.234-.373A9.77 9.77 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick links -->
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Categories -->
+      <div class="footer-links">
+        <h3>Categories</h3>
+        <ul>
+          <li><a href="DOLLAR.HTML">Notebooks</a></li>
+          <li><a href="PENS.HTML">Pens & Markers</a></li>
+          <li><a href="art-supplies.html">Art Supplies</a></li>
+          <li><a href="office.html">Office Items</a></li>
+          <li><a href="gift-sets.html">Gift Sets</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="footer-newsletter">
+        <h3>Newsletter</h3>
+        <p>Subscribe to get the latest deals!</p>
+        <input type="email" id="subEmail" placeholder="Enter your email" />
+        <button onclick="subscribe()">Subscribe</button>
+      </div>
+
+    </div>
+
+    <!-- Copyright bar -->
+    <div class="footer-bottom">
+      <p>© 2025 <span>Universal Stationary</span>. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    function loginUser() {
+      var email    = document.getElementById('email').value;
+      var password = document.getElementById('password').value;
+
+      if (email == '' || password == '') {
+        alert('Please fill in all fields!');
+        return;
+      }
+
+      alert('Login successful! Welcome back.');
+    }
+
+    function subscribe() {
+      var email = document.getElementById('subEmail').value;
+
+      if (email == '' || !email.includes('@')) {
+        alert('Please enter a valid email!');
+        return;
+      }
+
+      alert('Thanks for subscribing!');
+      document.getElementById('subEmail').value = '';
+    }
+  </script>
+
+
+</body>
+
+</html>
