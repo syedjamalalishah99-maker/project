@@ -2,100 +2,179 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Dropdown Navbar</title>
+    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
     <script src="./jquery-4.0.0.min.js"></script>
 </head>
 <style>
-        .container{
-    margin-top: 20px;
-}
-.row{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-
-.card{
-    width: 18rem;
-    margin-bottom: 20px;
-    border-radius: 1px solid;
-    border-radius: 10px;
-    box-shadow: 0 0 20px  #0ef;
-    overflow: hidden;
-    background-color: #000;
-   
-
-}
-.card-title{
-    color: white;
-}
-
-  .card:hover {
-            transform: scale(1.05);
-        }
-
-.card-img-top{
+  .card-img-top{
     height: 200px;
     object-fit: cover;
 }
-.card-body{
-    padding: 15px;
-    text-align: center;
-  
-}
-.card-text{
-    font-size: 1rem;
-    color: black;
-    margin-bottom: 15px;
+
+
+.logo{
+  padding-left: 50px;
 }
 
-.btn-primary{
-    background-color: #007bff;
-    border: none;
-    padding: 10px 20px;
-    color: white;
-    text-decoration: none;
-    border-radius: 5px;
-    font-size: 1rem;
+
+.footer {
+
+    
+  background-color: #111;
+  padding: 20px;
+  text-align: center;
+  color: white;
 }
 
-.btn-primary:hover{
-    background-color: #0056b3;
+.social-icons {
+  margin-bottom: 10px;
 }
-body{
-    background-color: #000;
+
+.social-icons a {
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 26px;
+  transition: 0.3s ease;
 }
+
+
+
+
+
+
 </style>
-<body>
-    <div class="container">
-        <div class="row" id="paino-row">
 
+<body>
+
+  <head>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </head>
+
+     <!-- navbar -->
+<div style="position: relative;">
+
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+
+      <a class="navbar-brand" href="#">
+        <img src="./assests/new-logo.png" alt="Universal Stationary" />
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto gap-1">
+
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="about.HTML">About</a>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Products</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="./Notebook.html">Notebook</a></li>
+              <li><a class="dropdown-item" href="PENS.HTML">Pens & Markers</a></li>
+              <li><a class="dropdown-item" href="art.html">Art Supplies</a></li>
+              <li><a class="dropdown-item" href="./office.html">Office Essentials</a></li>
+              <li><a class="dropdown-item" href="./gitft.html"> Gift Sets</a></li>
+            </ul>
+
+            <li class="nav-item dropdown">
+
+                <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Brands</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="./dollar.html">DOLLAR</a></li>
+              <li><a class="dropdown-item" href="./PAINO.HTML">PAINO</a></li>
+              <li><a class="dropdown-item" href="./DUX.HTML">DUX</a></li>
+              <li><a class="dropdown-item" href="./dom.html">DOM</a></li>
+            </ul>
+
+            
+             
+            </li>
+
+
+
+         
+
+          <li class="nav-item">
+            <a class="nav-link" href="CONTACT.HTML">Contact</a>
+          </li>
+
+        </ul>
+        <div class="d-flex align-items-center gap-2 mt-2 mt-lg-0">
+          <a href="login.html" class="btn-login">Login</a>
+          <a href="signup.html" class="btn-signup">Sign Up</a>
+<a href="#" class="btn-cart" id="cartBtn">🛒 Cart (0)</a>          </div>
+
+    </div>
+
+    </div>
+  </nav>
+
+
+  
+
+<!-- navbar end -->
+
+ 
+  
+
+
+
+<h1 style="text-align: center; font-size: 90px; font-weight: 50px; font-style: initial; border-bottom: 1px solid; margin-left: 400px; margin-right: 400px; color: white;">PRODUCTS</h1>
+
+
+  <div class="container" id="card">
+    <div class="row" id="myrow">
+       
+      
         </div>
     </div>
-    <script>
-         let html= "";
-        fetch('paino.json')
-        .then(Response => Response.json())
-        .then(json =>{
-          for( let value of json){
-            html +=   ` <div class="col-4  mb-3">
+ </div>
+ <script>
+    let html = "";
+
+    fetch('data.json')
+    .then(response => response.json())
+    .then(json =>{
+        for(let  value of json){
+            html +=   `<div class="col-4  mb-3">
         <div class="card" style="width: 18rem; ">
-  <img src="${value.c_image}" class="card-img-top" alt="..."heigth= "200">
-  <div class="card-body">
-    <h5 class="card-title">${value.Title}</h5>
-    <p class="card-text">${value.Price}</p>
+  <img src="${value.p_image}" class="card-img-top" alt="..."heigth= "200">
+   <div class="card-body">
+    <h5 class="card-title">${value.title}</h5>
+    <p class="card-text">${value.price}</p>
+    <p class="card-text">${value.discription}</p>
     <a href="somewhere.html" class="btn btn-primary">Go somewhere</a>
   </div>
+
 </div>
 </div>`
 
+
         }
 
-          document.getElementById('paino-row') .innerHTML=html
-        })
-    </script>
-    <script src="./bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+        document.getElementById('myrow').innerHTML= html;
+
+
+    })
+
+   
+</script>
+
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+<script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+
+
 </body>
 </html>
